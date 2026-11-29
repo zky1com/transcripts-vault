@@ -1,11 +1,14 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-11-28T20:13:16Z
-Date range: 2017-10-25 -> 2026-11-28
+Generated at (UTC): 2026-11-29T20:10:16Z
+Date range: 2017-10-25 -> 2026-11-29
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-11-29 | 01_Videos/Bloomberg Television/Upcoming Holiday Box Office, Leadership In Time of AI.md
+- 2026-11-29 | 01_Videos/Bloomberg Television/Entertainment Giants Double Down on Scale.md
+- 2026-11-29 | 01_Videos/Bloomberg Television/Baked by Melissa Expands Beyond the Bakery.md
 - 2026-11-28 | 01_Videos/Bloomberg Television/Walmart Leans on Value and AI for Holidays.md
 - 2026-11-28 | 01_Videos/Bloomberg Television/Travel Demand Holds Despite Higher Prices.md
 - 2026-11-28 | 01_Videos/Bloomberg Television/Rwanda to Host F1’s Return to Africa, Will It Pay Off.md
