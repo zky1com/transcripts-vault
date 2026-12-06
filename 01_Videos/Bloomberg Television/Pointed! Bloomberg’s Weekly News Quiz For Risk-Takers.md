@@ -3,17 +3,17 @@ title: "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers"
 people_mentioned: []
 channel: "Bloomberg Television"
 channel_id: "UCIALMKvObZNtJ6AmdCLP7Lg"
-video_id: "e2Z0wpq72F8"
-url: "https://www.youtube.com/watch?v=e2Z0wpq72F8"
-publish_date: 2026-11-21
-publish_timestamp_utc: "2026-11-21T15:50:11Z"
-duration: "6:03"
-duration_seconds: 363
-views_at_import: 7047
+video_id: "DYWijEBrIWs"
+url: "https://www.youtube.com/watch?v=DYWijEBrIWs"
+publish_date: 2026-12-05
+publish_timestamp_utc: "2026-12-05T16:28:47Z"
+duration: "5:05"
+duration_seconds: 305
+views_at_import: 5352
 transcript_language: "en"
 has_captions: null
 transcript_status: "done"
-word_count: 1150
+word_count: 1033
 content_type: ""
 delivery_mode: ""
 broad_category: ""
@@ -41,132 +41,120 @@ tags: []
 ## Full Transcript
 
 <details>
-<summary>Click to expand full transcript (1150 words)</summary>
+<summary>Click to expand full transcript (1033 words)</summary>
 
-It's time now for this weekend's Point
-of News quiz. Lisa Mateo here, as always, to quiz us
-on and keep us honest. She was in lesser known stories, the
-ones we should have read but didn't. Yes, it is the best way to put this is
-going to be a tough one. But yeah, no, I have no.
-We got so much entertainment this week. I know, I don't know how many bad
-stories. This week we had a presidential trip.
-We had stock market shenanigans. Yeah I know that's right.
-It's a it's a lot guys. But when you are in our three categories
-or right category that's all we have because you have your 30 chips safe to
-place your bets on how confident you feel about each category of this.
-How do you feel about video games? Video games for kind guy
-who's doubling up on that double up with David Gura doubling up on that.
-Okay, second category in the video. Um, maybe I should double up on that.
-I'm worried about that. I'm worried it's going to be something
-like, oh, no, I'm a devil. You are okay if you lose them all.
-Well, and the third category is South South Korea, Republic of Korea.
-Are you putting nothing on that? I'm getting nothing on.
-All right. Why do you split?
-Let's do it. Even Steven across the board will be a
-bonus for the way to preserve this very agreeable bonus round.
-Yeah. All right, you guys have your bets set.
-Let's start with our first question for video games.
-Ready games. You got this.
-You got this one. Okay.
-What American city is the newly released Grand Theft Auto of my day?
-I think you should play, Don. It's an easy one.
-I know you guys got this. Okay.
-Ready? You want to flip it?
-What do you got? Miami.
-My city. Correct?
-Correct. You should have saved your second guess
-yourself every second. Guess myself.
-But actually, local leaders in Miami are worried because they're thinking, you
-know, we the this is like, you know, this family friendly police and this car
-theft. And listen to Miami.
-It is a mix of all it is a mix of. That is why it's it's a great place
-okay. But it did pretty good 3.79 billion in
-sales and the household was Response will tell you the household is playing
-strong and still going. Have you watched the game being played?
-I have it looks like a movie. It looks really cool.
-I don't know what I really like. I'm not a gamer, I'm not either and I
-don't know how I'm bad at it, but it is cool and it's cool.
-And they will DoorDash throughout the night to get that game finished.
-Let's go on to it. Okay.
-All right. I won't ask any more questions.
-So I'm doing a video as of could I get my son in trouble?
-Uh, here is your question for Nvidia. What is the name of the data center chip
-model that in video is no longer selling to China?
-I know, Christina, my apologies. That's it.
-Like, I'll I'll repeat the question just in case.
-Okay. So what is the name of that data center
-chip model that Nvidia is no longer selling?
-I actually read this and thought, I've never heard of that before, and it
-definitely didn't stick in my brain. I wrote the 1001 thousand.
-Good, good try. Good try.
-No, the less awesome one, the less. Those are good try, guys.
-I'm impressed. It is Hopper.
-Um, yeah. I never heard of the actual name.
-Maybe. Can we check that?
-No, no, no, we we can't check that. If it's Hopper is the nickname of it.
-You just. Oh.
-Uh, yeah, I get the points. Oh.
-They're checking. Okay.
-Oh. Maybe real.
-Oh. No room.
-Let's get that. I just want to make sure it's not.
-No, no, no, I continually said I will. I am the judge of this quiz.
-And I say no is we have a team of arbiters.
-Negative. Yeah.
-Go ahead. Okay.
-Yeah. Let's move on to South Korea okay.
-Shall we? All right.
-What do we have to score here? The game is a wood chipper when it comes
-to the world trade because you doubled up on Nvidia David.
-So I guess you press hubris okay. Okay.
-South Korea here it is. Okay.
-South Korea suspended flights and they delayed its stock market opening for so
-noon. Um what type of event is that.
-So news. So news A
-is that the problem? It's a big can I call a it's a new.
-Yes. Cannot spell today or son what type of
-event. What type of event is it.
-Yes. What is that.
-It's a big thing. They're there.
-Suspending flights, deleted stock workload, a weather event, a weather
-event, some sort of test. Yes.
-I will give it to you. It is.
-It is a standardized exam there.
-Correct. Well, see, there you go.
-Right on. Perfect.
-But they did. It's a big thing.
-It determines where you were. Um uh, University of Michigan.
-So it's a huge there's some controversy. I read this briefly, but there was some
-controversy last year with somebody cheated.
-And so they wanted to make sure it was like extra good testing conditions this
-year they're trying to make up for. They have to make up for further
-consequences. We saw this in India, too.
-This is what kicked off the student protest there and led to the cockroach
-movement. So know national dance exams are a bonus
-round when I can be myself. I seem to be missing your Nvidia chips.
-Christina. When the Hopper two.
-Yeah. You got that room?
-Yeah. Hand them over.
-Hand them over. Yeah.
-We got to keep track the score here. 20 David ten.
-Because the bonus. Here we go.
-This is mascot is the bonus. This is a visual.
-So you're gonna have to look at this radio audience I will describe it.
-What company is making this purple rabbit its new mascot?
-Okay. Radio audience.
-What is it? Japanese company.
-Yeah, but what company is making it the new mascot?
-How? How to.
-You're going to be a Japanese company. Japanese companies do I know I wrote
-Sony, Sony. Now what do you dream?
-But I don't know. The name of the game is Japanese train
-East Japan railway. What do you think?
-What do you. That's a train.
-Really? That's a train manufacturer, a railway
-bridge. Yeah.
-All right, well, I guess. Okay, okay.
-No, it is huge. Japan doesn't matter because I think
-anyway, despite your best attempts at it, I hope this provides shorter,
-redemptive fodder at the Ruffini Thanksgiving in the days ahead.
+I have no idea what news there was this
+week other than white House or Nvidia. That's like, this is going to be a tough
+one. This is going to be a tough one.
+And it's not multiple choice. So it's tougher for you guys.
+I know it's okay if you're playing at home.
+Here's how the rules go. And just a refresher for you two Tim.
+Um, so there are three different categories okay.
+You have 30 chips in front of you. Every time I name a category, you're
+going to think about it. Do you feel confident?
+If so, you're going to put ten chips, maybe feel really good and you gonna put
+20 chips. Remember we do multiples of ten because
+we don't like yes no math at this morning.
+So keep it in ten okay. And then you write your answer on your
+whiteboards. You flip him, we see who gets him right.
+And then if you get it wrong, I get your chips.
+Okay? That's how it works.
+All right, let's get started. All right.
+Here's your three categories so you can see how are you going to place your
+chips. First is international business.
+Um second is technology and third is food and beverage.
+Okay here we go. How do you feel are you placing I don't
+do it kind of time and time to I don't feel covered in any of these.
+Um, also, technology is equally confident in all of them.
+Technology is equally broad. Like, that's an insanely broad category.
+So. All right, here we go.
+All right. Okay, let's get to your first one okay.
+So this is international business. So your question is Aliko Dangote oil
+refinery, his oil refinery okay. It just had Africa's biggest IPO.
+What city is it headquartered. It's Africa's biggest IPO illegal.
+Dangote oil refinery just had Africa's biggest.
+And what city what city is the question. So you have to think of what city is it
+headquartered. Mhm.
+Does it total gas. Yeah it's a tough one.
+And I was like I don't know. Come on confidence.
+Let's go one okay okay. All right.
+Uh yeah okay. Ah you can tell a David I don't know.
+Yeah okay.
+Great. Ready.
+Yeah. It into that okay.
+Flip it live Los Lagos okay. What do you have.
+Joburg. Joburg Lagos.
+Oh come in Nigeria if you are the largest IPO
+for an oil and gas company in Nigeria okay fine.
+All right. Thank you.
+And their debut shares of of the refinery petrochemicals rose as much as
+24%. So that was that was huge.
+Wow. Christina coming through there.
+Very. Listen, you talked a big game.
+I don't know. Wait, wait.
+You have to take his chips. Oh, I do, we have to take his chips.
+Okay, here we go. All right.
+Technology is your next one. Okay, I don't think we got that.
+What is the name of Amazon's new workplace productivity productivity
+application called? Okay.
+It is Amazon's new work workplace productivity application.
+What is it called. It's from Amazon.
+Mhm. Let's see if you can get it.
+I don't know. Hmm.
+I did not know this one. Okay.
+Flip it. What do we got.
+Tim. Alexa plus.
+Alexa plus Alexa is tired legs, and you're just funny.
+Mine was just a guess. Ooh, it's called quick, actually.
+Oh, I didn't know that. And I didn't know this, either.
+These are the ones this is I remember this.
+Don't blame the question. Leave me here.
+You gotta give me your chips again. Okay, so I get Christina's, and I get
+Tim's. All right.
+So, Christina, your head, I mean, barely is your I fingered and questioned and I
+don't do well on food and beverage. My least favorite part of the show.
+But you can do good on this. Until now.
+Okay, food and beverage. Here's your question.
+It better be like cookies. What vegetable?
+Well, okay, here we go. And no cookies.
+What vegetable was named Vogue's vegetable of the year after a 12%
+increase in sales? Okay, I'm guessing only because I know
+there's a bag. Oh.
+Oh, but I don't know if this is what it is.
+Okay, I wonder if that's okay. Um, now I'm curious as to what you're
+going to write. Okay.
+Vogue. Okay.
+What do you mean, cucumber? Artichoke.
+Artichoke? No, it is actually cabbage.
+Yes, because we're going to do, like, the
+gung ho. Oh, God.
+I like the kimchi and the gut health. I should have gone with it because we
+were talking about kimchi. I always want the kimchi questions, so.
+Okay, so, Tim, you know, you're out and nothing here but points.
+Oh, you. How about maybe some easier questions?
+Okay, so I was gonna. I'm sorry.
+Did you. You were saying you destroyed me like.
+Yeah. And you really destroyed me by getting
+one, right, dude? It was a low bar today.
+It's a big one. I think David Gura is standing by to
+gloat. David, how are you?
+Are you on with us? Yes, I am here.
+Feeling like Tim. You've let me down.
+You I was invested so much in. You're trying to carry on this.
+Carry on. This couldn't do the tour history.
+If you noticed, David Gura. Tim did not accuse me of cheating when I
+won. This time, though,
+uh, I even helped him in the proprietary chat.
+I, you know, I don't have any technology.
+I don't know of any technology or even Amazon.
+Quick in front of him. We took his laptop away from him.
+So if you were giving him tips, we we got all your your players.
+He was texting him and not even any help from the get honest from from Tim the
+director and my IFB. No the tip of the Tim's did not help
+each other. That's not okay.
+All right. See David, did you did you miss the
+quiz? I'll avenge this next week.
+I'll avenge, as I'm sure did, the same. You know, I was playing along, playing
+along at home, and so many viewers and listeners do, I know?
 
 </details>

@@ -1,0 +1,48 @@
+---
+title: "Everyone's Giving Up On SoFi. I'm Not (Here's Why)"
+people_mentioned: []
+channel: "The Market Monkeys"
+channel_id: "UC8R0iSKZS8USTJiOJNneMMw"
+video_id: "biQmg5u9oYg"
+url: "https://www.youtube.com/watch?v=biQmg5u9oYg"
+publish_date: 2026-11-30
+publish_timestamp_utc: "2026-11-30T16:28:17Z"
+duration: "10:07"
+duration_seconds: 607
+views_at_import: 12561
+transcript_language: "asr-en"
+has_captions: null
+transcript_status: "done"
+word_count: 1626
+content_type: ""
+delivery_mode: ""
+broad_category: ""
+subcategories: []
+series_name: ""
+episode_id: ""
+primary_person: ""
+host_names: []
+interviewer_names: []
+interviewee_profiles: []
+speaker_profiles: []
+organizations_mentioned: []
+locations_mentioned: []
+tools_mentioned: []
+companies_mentioned: []
+topics: []
+tags: []
+---
+
+
+
+
+
+
+## Full Transcript
+
+<details>
+<summary>Click to expand full transcript (1626 words)</summary>
+
+With all of the AI news lately, with all of the tech trouble we've seen lately, I think we totally forgot about the other stocks on the stock market. And today I am going to break down one of them, SoFi Technologies. This is actually a company I opened my personal opposition in just a couple of months ago on the deep of about $15 or $16 per share. So right now as the stock trades under $14 per share, I am in losses myself. So of course I am curious to know what's going on with the stock of this company, whether there is a chance for a rebound. If yes, when will it happen? What to expect from SoFi heading into 2027 and in general how all of the policies, regulations and the new government might impact the stock of this company. If you are SoFi shareholder, there is a strong chance that you are also in losses like me. And I believe that this video should be interesting and informative for you. If it will be, don't forget to support this channel by pressing the like button and subscribing. Let's begin. Probably the most confusing part of this story is the fact that latest quarter was actually a record-breaking quarter for SoFi in its history. So revenue grew 44% year over year and the company added 1.2 million members in just 3 months, which is incredible. Besides, it raised guidance for 2026 and actually gave a full 2027 guidance one month earlier. Management expects around $6.4 billion of revenue next year with 90 cents on earnings per share, which would be almost 50% growth in profit. But what did the stock do? It went up for a day, but then it was falling seven sessions in a row. And this is very unfortunate because as of right now the stock is down by almost 50% in 2026 while the S&P 500 is actually up. So it means that is doing really really really bad compared to the market. And the main reason for this or at least the main reason for the fall of the last couple of months is the interest rate. Of course, before the stock of this company was very expensive and we could justify it by the fact that the market had very bright outlook for the future. We did not actually expect rates to increase. We actually expected rate to go down. And in such environment SoFi could actually thrive and SoFi could do very very well. But then the landscape changed and as a result, of course, investors started freaking out about stocks like SoFi and that was the main reason for the drop in 2026. But let's focus on the current worry of the investors interest rates because not only the rate increase that happened earlier in September made a huge difference here, but actually another rate increase that the market expects in December. So the next meeting is going to happen on December 9th and in October inflation came actually hotter than expected and as a result, as of right now futures and prediction markets put the odds at around 95% for a quarter point increase which would take rates up as high as 4% to 4.25% Now whether it means that the stock of this company will drop on the news after the rates are going up, I would claim that no because usually the market reacts to the news just when the market expects only them to happen, not actually when it is happening unless this is something surprising. But as of right now, as I already said, the market expects the rate to go up. So the drop that we are seeing right now is actually related to this. So basically investors are already pricing in SoFi not only that the will be higher, but that the business of the company will actually suffer as a result. So as of right now, we could say that if rates are not being cut, which is unlikely, but still, if rates are staying flat, it may actually mean that we will see a rebound, a short-term rebound of the stock of this company. Or another scenario for a rebound is if, for example, the rates will go up, but on the next earnings, we would actually see that rates is not such a big deal for SoFi as the market expected, then it could be another positive catalyst for the stock of this company. Now, discussing what to expect for 2027, we actually see most of the big banks saying that they expect higher rate environment in at least first half of 2027, which basically means they are expecting to see another at least one to two hikes in rates in the first half of 2027. Some banks are saying that after this, we might actually see rate cuts in the second half of 2027, but of course, nobody can know for sure. This is how the situation looks right now as of this moment, but of course, you have to follow the situation in order to stay updated. Now, the good news is the fact that in its guidance for 2027, SoFi had actually already included two rate hikes and did not include any rate cuts, which basically means that the company is ready for a realistic scenario or let's say realistic bearish scenario. And in the best case scenario, the company will easily, of course, beat what it expected to see because the environment could actually be better than priced in. And that's actually another point, and most likely you know that that SoFi heading into this year, they expected two rate cuts, and instead, we've got already one rate hike, and maybe we will get another one. And this is the reason why the stock fell so much this year. But if right now the situation is going to be reversed, then of course we would expect if the landscape will be better, then the stock of this company will actually go higher. But at the same time, of course, we cannot predict when exactly will that start happening. And even not the short-term rates that Fed impacts are important for SoFi, but actually the long-term rates. And they are dependent on the deficit. And as of October, the deficit was the worst basically ever of about $2 trillion, which is about 6% of the budget. This is a very bad situation for the US to be in because it basically means that it spends way more than it collects. So it means that they have to borrow more. And when the borrowing goes up, investors expect to see higher yields. And this came right after the elections where Democrats took both the House and the Senate. And Trump already said that he will be Mr. Veto. So basically he will not be agreeing on any policies of Democrats. And this is bad because it means that the deficit is huge, the borrowing is huge, and there is no one who can actually fix it. So we will see this kind of annoying gridlock [snorts] for the next two years, which basically makes the overall landscape for all of the banking companies and financial institutions in the US unfavorable. And SoFi is one of them. On the other hand, taking look at SoFi, we could actually see that SoFi doesn't do very bad in this environment. If we look at the net interest margin, which is the gap between what it earns on loans and what it pays for deposits, which should actually worsen as the rates are going up, it went up for this quarter to above 6%. And deposits keep growing because people like the high savings rates, and losses on personal loans keep falling because SoFi's borrowers are actually people with high credit scores, and the CEO actually himself said, I think we can operate just as well in a high rate environment as we can in a low rate environment. You never know what you can truly do until you get there, but the results are very clear. And of course, one quarter is not a rule yet, but if in the next quarter we will see also great results from this company, it would actually mean that the sell-off was overdone and that the fears about rate hikes were also overdone and they were not justified. If that happens, then of course SoFi has a chance for a rebound. And also another thing that is not generally good but good for this company is the fact that federal Grad Plus program is closed as of July 2026. So it means that starting July through 2029 gradually SoFi will see more and more students coming for them for private loans. Now putting it all together, answering the question whether SoFi can rebound, the answer is definitely yes because market sent the stock of this company down way before we could see the impact on the numbers. And if the impact on the numbers is not there, then of course SoFi has a potential for a strong rebound in 2027. And we should not actually see rate cuts for SoFi to go back up. We should see at least the market expectations about the rate cuts, the rates to be stable, or if the market is going to start expecting the rate cut, then this will be the moment when SoFi stock will start going up. If you found this information useful and valuable, don't forget to support this channel by pressing a like button and subscribing. I will see you on our channel next time. Happy investing.
+
+</details>
