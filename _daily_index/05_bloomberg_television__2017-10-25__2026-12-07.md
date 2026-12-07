@@ -1,11 +1,39 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-06T20:17:18Z
-Date range: 2017-10-25 -> 2026-12-06
+Generated at (UTC): 2026-12-07T20:13:57Z
+Date range: 2017-10-25 -> 2026-12-07
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-07 | 01_Videos/Bloomberg Television/What Matters More for Markets, CPI or Fed Decision.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Waltz a 'Really Good Hire' As Press Secretary, Says Mulvaney.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Wall Street’s 23-Hour Trading Day Begins, Tech Stocks Dominate.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Wall Street's 23-Hour Trading Day Gets Underway in Asia.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Wall Street Starts 23-hour Trading, 5 Days a Week.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Wall Street Goes 235 and Asian Retail Already Finds Its Favorite Stock.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Very Possible Nvidia CEO Huang Gets Fired Again, Says Seaport's Goldberg.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Trump Says He Doesn't Want Nvidia to Lose Huang.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Tesla, SpaceX Merger Fails as Nvidia Scrutiny Mounts.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Tech Turmoil to Roll Into This Week Market Analysis.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Stocks Waver as Huang Faces More Hearings; EU to Launch Tariff Measures.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Schumer Lays Out Lofty Aims for Dems Ahead of 2028 Retirement.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/NYSE President on 23-Hour Trading Day.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/NY Governor Hochul Wants to Raise Taxes on the Rich, Corporations.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Nvidia’s Huang to Face More Lawmaker Questions as Crisis Deepens.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Lisnard Sustains Surge in Polling, Traders Fear More Nvidia Turmoil.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Lilly’s Next Obesity Shot Outperformed Blockbuster Zepbound.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Jensen Huang to Face More Questions as Nvidia Scandal Deepens.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Investing Beyond the AI Headlines.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Huang Addresses Affairs, AI Chips in Bruising Senate Hearing.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Gold Could Touch Ceiling of $4,200, Says Broker Garner.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Garg 23-Hour Trading Will Mean Faster Market Reaction.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/EU Plans Tariffs, Export Curbs to Reduce Dependence on China.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/EU Eyes Economic ‘Kill Switch’ as China Trade Tensions Rise.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Eisenkot Says He Has Coalition to Oust Netanyahu as Houthi Drone Hits Riyadh.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Crossmark's Bob Doll Expects Fed Rate Hike, Year-End Market Rally.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 1272026.md
+- 2026-12-07 | 01_Videos/Bloomberg Television/AI Trade Under Scrutiny as 235 US Trading Kicks Off.md
 - 2026-12-06 | 01_Videos/Bloomberg Television/What Happens When the Free Market Beats Affordable Housing at Its Own Game.md
 - 2026-12-06 | 01_Videos/Bloomberg Television/Weak Jobs Data Unlikely to Deter Fed Rate Hike.md
 - 2026-12-06 | 01_Videos/Bloomberg Television/Wall Street Moves to 23-Hour Trading.md
