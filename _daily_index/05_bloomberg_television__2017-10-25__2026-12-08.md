@@ -1,11 +1,41 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-07T20:13:57Z
-Date range: 2017-10-25 -> 2026-12-07
+Generated at (UTC): 2026-12-08T20:23:27Z
+Date range: 2017-10-25 -> 2026-12-08
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-08 | 01_Videos/Bloomberg Television/UK Conservatives Pledge to Cut Taxes on Stocks.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Three Tankers Hit Near Fujairah as Attacks Threaten Gulf Oil Recovery.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Tesla, SpaceX Deal Could Still Happen, Dan Ives Says.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Stocks Rise as Nvidia Rebounds; Trump Threatens Ukraine Aid.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Sen. Scott on Possible Govt. Shutdown, Nvidia's CEO.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/RBA Hits Pause, But Inflation Battle Is Far From Over.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Private Markets Gain More Access to 401(k) Retirement Plans.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Premier League Says Man City’s Al Mubarak Knew of Scheme.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Nvidia's Lawyer Praises Huang, AI Trade Sentiment Lifts.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Nvidia Rebounds as Fed Decision Looms.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Nvidia Lawyer's Testimony Raises More Questions.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Microsoft Seeks Limits on ‘Most Dangerous’ AI.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Megaspeed Executives Contacted China's Spy Agency NYT.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Mamdani Tax Plan a 'Game Changer' for New York.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Mamdani Seeks $8B Tax Hike on Wall Street and NYC’s Rich.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Mamdani Seeks $8 Billion Tax Hike on Wall Street & NYC's Rich.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Dollar Tree Evolves at 40.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Currie Says Gas, Oil Markets Underestimate Hormuz Risks.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/China Tech Stocks Extend Gains After Beijing Support Pledge.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Chevron CEO Wirth on Blue Texas, Permitting Reform, Oil Market.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Can Crypto Survive the AI and Quantum Computing Threat.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Bonds Offer Alternative to Stocks Swings Market Analysis.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 1282026.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Bitcoin’s 68% Crash Stands Apart From Previous Crypto Meltdowns.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Bitcoin Enters Longest Bear Market on Record, Down About 68%.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Bessent Threatens Iran With 'Devastating' Response If Iran Attacks.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Bessent Lays Out Next Phase of Iran Sanctions Campaign.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Australia's Economy Weakens as RBA Battles Inflation.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/Alexandria Ocasio-Cortez Intends to Run for Senate in 2028.md
+- 2026-12-08 | 01_Videos/Bloomberg Television/AI Trade Steadies After Nvidia Turmoil.md
 - 2026-12-07 | 01_Videos/Bloomberg Television/What Matters More for Markets, CPI or Fed Decision.md
 - 2026-12-07 | 01_Videos/Bloomberg Television/Waltz a 'Really Good Hire' As Press Secretary, Says Mulvaney.md
 - 2026-12-07 | 01_Videos/Bloomberg Television/Wall Street’s 23-Hour Trading Day Begins, Tech Stocks Dominate.md
