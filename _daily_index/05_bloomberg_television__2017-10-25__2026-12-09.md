@@ -1,11 +1,46 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-08T20:23:27Z
-Date range: 2017-10-25 -> 2026-12-08
+Generated at (UTC): 2026-12-09T20:12:00Z
+Date range: 2017-10-25 -> 2026-12-09
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-09 | 01_Videos/Bloomberg Television/Why Lululemon is Getting Out of Footwear.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/What to Expect From the Fed’s Rate Decision.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Wall St Surges Toward M&A Record.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Van Saun Economy is on a Good Trajectory.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/US Accuses Chinese Executive in Nvidia Chip Smuggling Case.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/US Accuses Chinese Exec of Smuggling Nvidia Chips.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Trump Reportedly Demands Rate Cut Ahead of Fed Decision.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Toomey Says Nvidia Probe Has ‘A Long Way to Go’.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Thune Says Megabill Talks Continue.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Stocks Fall Ahead of Fed Decision as Trump Demands Rate Cut.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Risks Behind the AI Boom.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Rate Hike Will Help Fed Hit Inflation Goal, Warsh Says.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Nvidia SEC Deadline, Broadcom Earnings Test.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Nvidia Scrutiny Hits AI Trade, Bloomberg's Women, Money & Power Begins.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Nvidia Rushes to File Its 10-Q On Time.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Nvidia Fears Overshadow the FOMC Market Analysis.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Nasdaq Takes Stock of a Blockbuster Year for IPOs.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Megaspeed Says Shuwei Shao Never Worked for Company.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Megadeals Will Continue In 2027 Wilson.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Jeff Bezos Takes Stake in Liverpool FC.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Houthi Strike Hits Kingdom Tower in Riyadh, Eisenkot Faces Knesset Vote.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/House and Senate Push Different Spending Bills Ahead of Shutdown Deadline.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Harker Says He'd Ignore Any Advice From Trump.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Franklin's Johnson Says Private Equity 'A Little Stuck'.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Former VP Mike Pence Is Asked If He's Running for President in 2028.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Former US VP Mike Pence on GOP Policy, Nvidia Fallout, 2028 Election.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Federal Reserve Seen Hiking Rates.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Fed Rejects Trump and Raises Interest Rates by 25 Bps.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Extended Market Hours Mean Opportunity for Nasdaq.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Eisenkot Closes In on Power After Israeli Coalition Breakthrough.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Crux Football Is Separating Women’s Clubs From Men’s CEO.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Congress Running Out of Time To Avert Shutdown.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 1292026.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision.md
+- 2026-12-09 | 01_Videos/Bloomberg Television/AI Fears Hammer Tech Stocks, Threaten Bitcoin's Future, Power India's Comeback Rally.md
 - 2026-12-08 | 01_Videos/Bloomberg Television/UK Conservatives Pledge to Cut Taxes on Stocks.md
 - 2026-12-08 | 01_Videos/Bloomberg Television/Three Tankers Hit Near Fujairah as Attacks Threaten Gulf Oil Recovery.md
 - 2026-12-08 | 01_Videos/Bloomberg Television/Tesla, SpaceX Deal Could Still Happen, Dan Ives Says.md
