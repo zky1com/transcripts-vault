@@ -1,7 +1,7 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-10T20:07:51Z
+Generated at (UTC): 2026-12-11T20:09:58Z
 Date range: 2017-10-25 -> 2026-12-09
 
 ## 01_Videos / Bloomberg Television
