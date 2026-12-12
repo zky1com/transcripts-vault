@@ -1,11 +1,61 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-11T20:09:58Z
-Date range: 2017-10-25 -> 2026-12-09
+Generated at (UTC): 2026-12-12T20:21:57Z
+Date range: 2017-10-25 -> 2026-12-12
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-12 | 01_Videos/Bloomberg Television/Why America's Biggest Law Firms Keep Collapsing.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/Wall Street Week  Why Law Firms Fail, Beef Economics, Resilient Holiday Spending.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/Trump-Xi Meeting Set to Dominate Miami G-20 Summit.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/Steven Rattner on the Reality Facing the New Democratic Congress.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/Rubio and Vance Navigate Political Paths Beyond Trump.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/Ritholtz Sees Cybersecurity as a Major Market Risk.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/Netflix’s Greek Hit Highlights Global Streaming Appeal.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/Congress Faces Year-End Fight Over Defense and Nvidia.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/Anduril CEO Says US Must Scale Up Weapons Production.md
+- 2026-12-12 | 01_Videos/Bloomberg Television/AI Boom Spurs ‘Revenge of the Physical World’.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/What Israel’s Eisenkot Means for Middle East & US.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/US Wants More Oil Tankers Going Through Hormuz, Wright Says.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Trump-Xi Meeting to Headline G20 in Florida.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Trump Says US to Extend Trade Truce With China.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Stocks Slide Reflects AI Growth Scare Market Analysis.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Stocks Ease From Global Selloff, Oil Drops on Growth Concerns.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Sienik Kyiv Hopes Holiday Truce Can Lead to Peace.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Quantum Space CEO on the Next Space Race.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Nvidia Scrutiny Raises National Security Questions.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Must-Read Coffee Table Books.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Market Guru Raamdeo Agrawal Sees Indian Stocks Gaining From AI Shift.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Lawmakers Race to Beat Funding Deadline.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Inside Nike’s Basketball Strategy With Karie Conner.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Huang’s Apology Fails to Sway Lawmakers.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Goldman May Hire Fewer Junior Bankers Due to AI.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Ed Yardeni Says 'We're in a Bull Market'.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Companies to Deploy AI at Scale in 2027 Randstad CEO.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/China Warns of Possible Retaliation After Nvidia Curbs.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Chanos Talks Nvidia, Tech, PE, Value of Short-Selling.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Chanos Talks Nvidia, AI, & PE; Wealth Tax.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12112026.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/Asian Stocks Hit Hard as AI Financing Risks Shake Markets.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/AI Stocks Rebound as Oil Prices Retreat.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/AI Selloff Sends Asian Stocks Tumbling.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/AI Jitters Persist as Brent Drops Below $85.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/AI Fears Hit Global Stock Markets, Nvidia Tightens Chip Controls.md
+- 2026-12-11 | 01_Videos/Bloomberg Television/50 Companies to Watch in 2027.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/The Asia Trade 12102026.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/Peter Tchir, Academy Securities Head of Macro Strategy.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/Nvidia to Own Chips, Control Use.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/Nvidia Slides as AI Data Center Financing Fears Spark Broad Market Selloff  Closing Bell.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/Morgan Stanley Sees Many Ways to Play AI Through Real Assets.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/Markets Rattled By Fed, CPI; Credit Fears Worsen.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/MacGuineas Says US Is Nearing a Fiscal Tipping Point.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/Luigi Mangione Must Face NY State Murder Trial, Judge Rules.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/Energy Infrastructure’s $100 Trillion Opportunity.md
+- 2026-12-10 | 01_Videos/Bloomberg Television/Amazon is Taking Alexa Out of the House with Panos Panay  Power On with Mark Gurman.md
 - 2026-12-09 | 01_Videos/Bloomberg Television/Why Lululemon is Getting Out of Footwear.md
 - 2026-12-09 | 01_Videos/Bloomberg Television/What to Expect From the Fed’s Rate Decision.md
 - 2026-12-09 | 01_Videos/Bloomberg Television/Wall St Surges Toward M&A Record.md

@@ -1,0 +1,48 @@
+---
+title: "US Wants More Oil Tankers Going Through Hormuz, Wright Says"
+people_mentioned: []
+channel: "Bloomberg Television"
+channel_id: "UCIALMKvObZNtJ6AmdCLP7Lg"
+video_id: "vfFLuJdPx3Y"
+url: "https://www.youtube.com/watch?v=vfFLuJdPx3Y"
+publish_date: 2026-12-11
+publish_timestamp_utc: "2026-12-11T20:59:08Z"
+duration: "9:24"
+duration_seconds: 564
+views_at_import: 2462
+transcript_language: ""
+has_captions: null
+transcript_status: "done"
+word_count: 1493
+content_type: ""
+delivery_mode: ""
+broad_category: ""
+subcategories: []
+series_name: ""
+episode_id: ""
+primary_person: ""
+host_names: []
+interviewer_names: []
+interviewee_profiles: []
+speaker_profiles: []
+organizations_mentioned: []
+locations_mentioned: []
+tools_mentioned: []
+companies_mentioned: []
+topics: []
+tags: []
+---
+
+
+
+
+
+
+## Full Transcript
+
+<details>
+<summary>Click to expand full transcript (1493 words)</summary>
+
+Mister secretary, welcome back to Bloomberg. It's always great to have you, sir. And I know you're joining us live from Indianapolis, today at an Indiana, Michigan power facility, to talk about the ratepayer protection pledge, and we're going to get into that. I just have to begin with what we're seeing in oil prices. Is this a good news story or a bad news story? Good news on supply or bad news on demand? Oh, this is a good news story on supply. This is a you know, Iran is doing everything they can to interrupt the flow of oil, and the US military is just showing you're not gonna stop the US military. No Iranian oil is flowing to the marketplace, but we're pretty... We're nearly back to pre crisis flows out of The Gulf. And, of course, we've had production growth around the world, including in The United States. So it's a good news story. Well... And on, The Gulf and the Strait Of Hormuz, in particular, can you quantify for us the actual flows that are taking place and whether or not there are risks, to that flow? Are mines still a problem? For example, what are what are the remaining hurdles? Oh, Iran is still doing everything they can to make it difficult. They're still shooting at ships. Mines have not been a real issue, but they're not a zero issue. So Iran is making trouble, but the US military is assuring the flow of of traffic out of there. We're still moving, crude, lots of crude, not quite as much refined products as I'd like to see, but we need to get a few more of the refineries back up to speed and all that refined product coming to the marketplace. That's what pushed gasoline and diesel prices so high last summer. They've come down quite a bit, but, actually, there's room for them to come down quite a bit more. Well, as you allude to the military's involvement here, mister secretary, I'm wondering if you can enlighten us as to the conversation that happened at CENTCOM's Freedom of Navigation and Energy Forum, in London this week. Not just, of course, CENTCOM representatives, but oil companies, shippers, commodity traders all present. What was the what was the outcome of that? We've seen reports that US officials asked traders and ship owners to send more tankers through the Strait, Hormuz. Was that the thrust of the conversation? Yes. We've we've gotta get... It does take more ships. You know, when Iran is there trying to fire on ships, you have to have more ships than we needed before. You know? And then there's a lot of ship to ship transfers. So it is requiring the shipping shipping industry to do more than they've traditionally done and to work in close coordination between commercial shippers, and the United States military. But, yeah, this is a situation we're in. And with president Trump's leadership, we're able to put this maximum pressure on Iran right now and keep the world supplied with energy. But that's a challenge. Does any part of that calculation, mister secretary, change now that it's Gotti Eisenkow who is, leading Israel, not Benjamin Netanyahu? No. I I I don't think it does. You know, general Isaac, he ran his campaign as well. You know, they... He understands just like Bibi did the threat that Iran poses to Israel and to commerce in The Middle East and ultimately to global security. So, you know, we'll see. He's brand new in power, but but, certainly, he's... He says the same story in the same line. I think we'll have a close working partnership with him. If we could move, from geopolitics back to, domestic affairs, mister secretary, of course, we saw, this congress, passed and president Trump signed into law, just recently the long awaited permitting reform package. What are some of the first projects that you expect will be expedited now that that has passed? Will it be data center focused? Now with the the biggest focus, the thing that's been the hardest to build in The United States is what we call linear infrastructure. So pipelines, transmission lines, those are the things that have been harmed the most without permit... Without common sense permitting. It'll also allow mines to open in The United States again, new activities at ports, major infrastructure projects. Hecca took Seattle fifteen years to permit building a new runway. That kind of stuff with president Trump's leadership will be quite different. And as we... You saw at our event here in Indiana, electricity prices are going down five percent three weeks from now on January 1. Two years ago, would you have thought about lowering in electricity prices? And because of that permitting reform legislation and just common sense energy policies, we're gonna see a lot more lowering of electricity prices across the country. Well, yeah, let's talk more about that because, yes, you are there in celebration of of the ratepayer protection pledge, and one example of that, benefiting customers in Indiana. Are you concerned at all, though, that you... These utilities are making commitments on capital based on potentially overly optimistic views of what demand is actually going to look like. No. You know, when shovels go in the ground to actually build this infrastructure, those are plans for data centers or new manufacturing facilities that are very far along. You know, there's all sorts of potential demand, but these these... This infrastructure is being built for projects that are very concrete. So I'm not worried about that. Mhmm. If I could ask you, though, on this, we've seen, reporting, some insights from ERCOT that found that two thirds of proposed data facilities, data center facilities that are seeking grid connections in Texas don't have customers yet. Has your department assessed how much, projected electricity demand nationwide is actually backed by binding already existing commercial commitments? We we look at that all the time. And in fact, one of the things we're doing, in partially in permitting reform, but in the reforms at FERC is to make it... You've gotta pay to be in the queue. You're gonna be prioritized be... Based on the reality of your project. Yes. There's a lot of people. There's just an option to just throw their name in the queue. So you can't add up the requests for new demand. That's a wild overestimate of what's gonna be the real growth in new demand. And and historically, that's been harder to sort through. We're making some reforms that'll make it more clear which is real and which isn't. We'll we'll have less noise in the queue. It'll still be an issue, but it'll be a little clearer. And and to zero in on Indiana where, again, you're joining us from today, they've secured commitments, I believe, of at least seventeen years, but, obviously, a lifespan some of this infrastructure can go well, well beyond that. Who should absorb the remaining costs associated, if technologies ultimately reduce their electricity consumption or or if they leave once these contracts expire? Well, what's great about the contracts in the rate payer protection pledge, which is now law through the permitting reform bill that president Trump drove through, because of those bills, that capital is paid up front. It's adding new switching infrastructure. That's adding the, transformers and the other infrastructure we need. That's paid for up front. And in fact, even a seventeen year contract with the terms that are being signed, that effectively covers the financial risk of that power plant. And if it's a natural gas power plant, it's gonna last sixty or eighty years. If it's a nuclear plant, it's gonna last a hundred years. So I think for generations in the future, there'll be additional infrastructure that was predominantly financed by these ratepayers even if they only use electricity for the first fifteen years. And, mister secretary, in our final minute with you, we obviously are spending a lot of time on our airwaves dissecting, the NVIDIA controversy and what it will mean, for markets, and more broadly considering how far, NVIDIA's tentacles spread. I know that the energy department actually has a number of contracts with NVIDIA as well. In our final minute with you, are you expecting any changes to those contracts given all of the questions around the company and its leadership specifically? I I am not. We have projects with them at our national labs to build new AI focused compute. Those projects are underway. Those computing assets are critical to drive scientific advancement, innovation, and things in our national security program. So, obviously, we have partnerships with AMD and other developers of this new sign, superintelligence computing. Sorry about that stumble. Mhmm. But, no. I I I I don't think we'll see any changes with us and, and NVIDIA.
+
+</details>

@@ -1,0 +1,48 @@
+---
+title: "Anduril CEO Says US Must Scale Up Weapons Production"
+people_mentioned: []
+channel: "Bloomberg Television"
+channel_id: "UCIALMKvObZNtJ6AmdCLP7Lg"
+video_id: "vVxo_8GrOk0"
+url: "https://www.youtube.com/watch?v=vVxo_8GrOk0"
+publish_date: 2026-12-12
+publish_timestamp_utc: "2026-12-12T15:49:36Z"
+duration: "7:27"
+duration_seconds: 447
+views_at_import: 2724
+transcript_language: ""
+has_captions: null
+transcript_status: "done"
+word_count: 1570
+content_type: ""
+delivery_mode: ""
+broad_category: ""
+subcategories: []
+series_name: ""
+episode_id: ""
+primary_person: ""
+host_names: []
+interviewer_names: []
+interviewee_profiles: []
+speaker_profiles: []
+organizations_mentioned: []
+locations_mentioned: []
+tools_mentioned: []
+companies_mentioned: []
+topics: []
+tags: []
+---
+
+
+
+
+
+
+## Full Transcript
+
+<details>
+<summary>Click to expand full transcript (1570 words)</summary>
+
+A line from the president stood out to me. He was talking about weapons, talking about the weapon stock in this country. So the problem is we don't make them fast enough. And I know that that's a big motivating factor for for Andrill. How has that changed the way that this country produces weapons, your your efforts to do them more quickly and less expensively? Yeah. So we've really been focused on this question of producibility. Right? So a lot of the existing weapons are phenomenal. Patriot, it's phenomenal. But we've never asked the defense industrial base to make something that can scale very rapidly. That was never the criteria. So everything we're looking at right now, be it, you know, kind of lower cost but still very functional, weapons that can complement or the higher end capabilities, that producibility and scalability is the number one objective. What effect is that having on the sector more broadly in terms of the collaborations that you're doing the way that other contractors are kind of thinking about the timelines for production of of weapons? Yeah. I mean, I can speak to what we're doing. And, you know, we've been investing in production facilities around the country. You know, particularly, we've got a large campus in Ohio at Arsenal one where we have designed it so that we can rapidly produce any of the different, you know, weapon systems that we need. And so I don't know exactly what the mix is gonna be, but I wanna provide optionality to the government to buy what they need, when they need it, and be able to scale quickly. And we've been finding suppliers that wanna be on that same journey with us that are responsive. Maybe they've worked in automotive historically. But bringing that new supply base into the mix, I think, is something that's, extremely compelling and very valuable for the government. Let's linger on this because the president brought it up as well, this notion of a manufacturing renaissance, doing more building within The United States. How do you think about where to build facilities larger... Enlarge in your footprint here in The US? The reality is, for what we're looking for, the way we're trying to design these products, designing around that manufacturability happens at the start. And once you've done that correctly, the limits on skilled labor, you know you know, high end welders, all of these things become just not as necessary. So the ability to place these facilities basically anywhere within The US or as international partners want to do their own coproduction, that becomes very, very straightforward once you've actually designed the products with that in mind. Talk a bit about the way that waging war has changed here in light of the conflicts that continue in The Middle East, Ukraine as well. We've seen so many autonomous weapons being used in both of those theaters. Do you think that that's a permanent change that we're gonna see? Is it germane just to those two conflicts, or is it likely to be kind of a more substantive universal change? Well, I I think the idea that, you know, war is very bounded short term is very ahistoric. That's not how most of these conflicts have gone, and most war, sadly, is quite protracted and industrial. When you look at the number of munitions that were consumed in the first, you know, month of Iran, it was something like 10 times as many as we consumed in the Gulf War. So just this idea that for war going forward and as it always has been is inherently protracted and inherently industrial. I think that's here to stay. I think it's always been true. And that industrial capacity is deterrence. And I think that's an important part for every nation to really think about, which is how do they not just create deterrence through showing they have strength, but actually through the ability to sustain and have capacity to do so. I wanna ask you a bit about Europe. Of course, Europe has made this commitment now to do more to defend itself. What does that look like from where you sit? How does that affect your business, Europe being more willing to spend more and do more when it comes to defense? So what we're seeing internationally is the desire to control their own destiny a little bit more. Right? And this is sovereign production. This is often designing their own capabilities that they can kind of choose and tailor for what they need for their specific problems. And that's something we're very much leaning into where, you know, as a US firm, finding those those allies that are partnered with The US, that have that long term relationship where we can put down roots and help them build out the capacity that they need. I wanna talk a bit about China, and that came up in the president's speech. And there is some dissonance. There is him talking about his relationship with president Xi, saying he's out of central casting, but also saying repeatedly that China poses this threat. How how do you see that threat in 2026 from China? China has done just an immense military buildup. Right? They are massively outproducing The US on ships, on missiles, on planes. Just from the sheer mass that they have been able to build up, it is just impressive by any measure. So they have this huge advantage on industrial capacity. Now the advantage The US still has is our military is the most, experienced, sophisticated, and well oiled military in the world. And China has not had to fight. There's all these complexities when you actually go to employ these in real environments with all the challenging things that happen there. So The US still has a major deterrence advantage in that our military is the most sophisticated in the world. And then a lot of our capabilities are more sophisticated than what China has to offer. So what, you know, we may lack in mass. We have a lot in sophistication. Now The US is also not being, you know, resting on that. Ever in The US, the focus is entirely on, you know, how do we build back up the capacity? How do we counter a lot of the strategies they've done to counter our way of warfighting? And how does that need to evolve? So I think The US right now still has significant deterrence advantage. I think, you know, nobody wants to see a state on state conflict. And the whole objective is to make it clear that a war will not yield the political ends that Xi is looking for, that it is not worth it, and, the cost would be too high. The president talked about wanting $1,500,000,000,000 for defense budget, an extraordinary sum, largest that we've seen in this country's history. How important is that to you and your work? What what difference does it make the size of that budget and if he gets that 1,500,000,000,000 that he wants? Yeah. You know, I think the reality is there's been a lot of great seeds planted that are starting to sprout on new defense innovations, how to bring new companies to real scale. And ever... There's a lot of companies like ours that are either, you know, at initial production or really starting to ramp into full scale production. The need to protect that investment that's been made over the last decade to show that the government will follow through on actually, you know, making these things come good, and looking at more efficient ways to do defense. I think protecting that investment is absolutely key. Brian, let me ask you lastly just about your company and its development. I saw a $90,000,000,000 valuation, prospect of an IPO here in the the years ahead. Where are you in the Andoril story at this point as you see it? Yeah. So, you know, we've been growing like crazy. Right? So I think we've nearly doubled revenue, actually a little over doubled revenue to about 4,500,000,000 this year. You know, we're ramping production even more going into next year. And, so the ability to have access to private capital to be able to fund these facilities, these factories, to be able to fund that growth has been immense. Right? And that's something that The US capital markets are just incredibly good at providing both in the public space and in the in the private space. The big advantage that we get being private is that we can just make these investment decisions that are very long term oriented, and look forward to where the industry needs to be. And that's been a huge advantage for us. So we're not in a rush to go public. You know, we'll do it when the time is right. But the private capital markets are just so efficient at this point at providing, you know, what we need. And look. The... We've raised a lot of money. It's a fraction of what is needed to run an AI company. And so we are... We're quite capital efficient as it goes, compared to a lot of the other industries that are being well funded right now. Brian, great to speak with you. Thank you very much.
+
+</details>
