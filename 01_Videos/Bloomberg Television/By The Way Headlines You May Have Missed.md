@@ -3,17 +3,17 @@ title: "By The Way: Headlines You May Have Missed"
 people_mentioned: []
 channel: "Bloomberg Television"
 channel_id: "UCIALMKvObZNtJ6AmdCLP7Lg"
-video_id: "U0382rTXsIE"
-url: "https://www.youtube.com/watch?v=U0382rTXsIE"
-publish_date: 2026-12-05
-publish_timestamp_utc: "2026-12-05T16:25:32Z"
-duration: "6:18"
-duration_seconds: 378
-views_at_import: 4678
+video_id: "3J2qpoFQkYg"
+url: "https://www.youtube.com/watch?v=3J2qpoFQkYg"
+publish_date: 2026-12-12
+publish_timestamp_utc: "2026-12-12T13:35:13Z"
+duration: "6:15"
+duration_seconds: 375
+views_at_import: 2325
 transcript_language: "en"
 has_captions: null
 transcript_status: "done"
-word_count: 1411
+word_count: 1335
 content_type: ""
 delivery_mode: ""
 broad_category: ""
@@ -41,142 +41,87 @@ tags: []
 ## Full Transcript
 
 <details>
-<summary>Click to expand full transcript (1411 words)</summary>
+<summary>Click to expand full transcript (1335 words)</summary>
 
-Welcome back to Bloomberg this weekend
-or BT dubs. I'm Christina Ruffini here with Tim Tam.
-Now David Gura. It's very upset when I say BT dubs.
-Would you say you guys haven't settled this yet.
-No, no. Okay.
-Would you say bt r b w uh bt w well yeah.
-Listen, you know, here's the thing. You know, if there's one thing you know
-about me, it's I'm on team David Gura. Oh my gosh.
-So you know it's a strength in numbers. You know it's like he's right here Lisa
-you will not catch me wearing a tie right.
-That is I appreciate it I do appreciate that.
-Lisa. Listen, I don't wear ties either, but,
-uh, Lisa does have some of the stories that, yes, you might have missed.
-Might have been the terminal. We were a little busy with a lot of tech
-news this week. So, Lisa, catch us up a little bit,
-miss. So this one's really cool.
-Um, you know how college is crazy expensive, right?
-Well, there are some kids who are getting creative on how to pay for it.
-So this one's in the Wall Street Journal.
-How to pay for college. Sell ad space on walls of your family's
-home. Okay, so this is a girl.
-Her name is Shayla Wolfe. She's 17, in Florida.
-She's homeschooled. Right?
-She wants to to Mississippi. Okay.
-She's been walking the dogs, doing nannying, doing all the things she
-worked at Starbucks. It's just not enough money, you know, to
-make for for college payment. So she got inspired by the Times Square
-billboard. So she started taping these little
-squares ads on the walls of the loft in their house.
-Okay. Then she posted video on TikTok with
-those squares in the background. Her mom thought she was crazy, but she
-didn't say anything. She was like, let me be supportive of my
-kid. It turns out that this went viral.
-Okay, so weeks later, that one wall became four walls in the house.
-Okay? She made about $18,000 from companies
-putting ads like the New York Mets, like Go Fund Me, like Lyft, like these big
-companies who did this because you know what?
-They were like, I'm gonna support this kid.
-Like she's, you know, going out there and she didn't go to college.
-She should be able to go to any college she wants.
-Yeah, with coming up with something like that.
-But this is also part of a bigger issue. Yes.
-Which is like how how are we going to pay for these things?
-I mean, you're going to see this at some point.
-Lisa is doing this right now, but it's absolutely insane.
-Even the mission creep. From the time I started my freshman year
-to the time I finished, there was a $15,000 a year gap in what tuition was,
-and the scholarship didn't change with wow.
-So I don't know how anybody is doing this and not for her.
-Well, if you know, if the robots take over, we won't need to do it,
-so that's fine. We'll just like, you know, just ChatGPT
-nervous. It'll be fine.
-Um, so college is expensive. You know, it's also expensive buying a
-home. Okay, so now you have the younger
-generation who are kind of teaming up. They're joining forces.
-Okay, so this one is in the Washington Post.
-Um, they are five friends in their 20s. They're trying to buy a big house
-together. So this is two couples, a single person,
-um, a single family home. And they're like, they live in Seattle.
-It's going to cost them about $800,000 if they want to do it.
-So now they want to, like, team up and live together.
-Okay. So you were starting this out by like,
-you know, the real world, uh, MTV's The Real World giving Big Brother.
-Yes it is. It's stuff like this doesn't always end
-well, but there is actually a business behind this.
-There's a company, SpaceX, who has started this and they are doing this.
-They're finding these people who want to buy homes together.
-Okay, so they sold 3 to 5 rooms and like this big Victorian mansion, um, they're
-essentially like permanent chairs in a group house.
-It's about $118,000 for one that looks like a less good condo.
-But you get like the full you get the shared kitchen, shared living room, like
-that kind of thing. Like Big Brother, like how you're
-talking about, um, I don't know, but it's becoming a thing because they're
-saying that, um, they're helping homeowners who want to sell part of
-their house to another person. Okay.
-So that's another way to do it. And they're also helping people
-establish the legal structure. Behind all that said, I was going to ask
-somebody if somebody wants to leave. I do have a friend who bought a vacation
-home with a friend. Yeah.
-And the one of there was a falling out, and it was like years trying to figure
-out how they divide it up and who wanted what.
-And it can be it can be a good idea while you're getting along, but there's
-very few protections. If you don't, it doesn't help.
-I don't know, but I mean, hey, they they've been living together in this
-cohabiting space for a while. So now they're all figuring, let's try
-it and buy something. That single person is going to get voted
-out by those two couples. That's when everyone starts having a
-single person on the group vacation, everybody always over.
-Or maybe that person will not be a single person forever, and that will
-change the dynamic too. Well, it hasn't worked out well enough.
-But on me go. Do you have any other stories?
-I do. Okay.
-Do you guys share your location on your phone with friends and family?
-Well, no. Absolutely.
-Yes. Absolutely.
-Yes we do. I tracked my dad
-and recently with my mother in law. Mother in law.
-Oh, wow. Yeah, yeah.
-Okay. We took it to the next level.
-That's. That's kind of cute, actually.
-Okay. Yeah.
-I tracked my mom, my husband and my kids.
-My kids tracks you. They all do.
-Okay, but there has to be reciprocity. Oh, that's right, you have to.
-No, no, you don't have to. In my book, there has to be reciprocity.
-Oh, I thought it was like WhatsApp where if you want to read it, you have to let
-them read yours. You can track someone and not let them
-know, you know, in an iPhone you can do it.
-Yeah. One way or two ways.
-Well, yeah, because my daughter gets upset because my son will not put on his
-tracking for her so she cannot track, you know, I'm with your son.
-I would do so. But this is a whole thing.
-This in the New York Times. Okay.
-So it's an opinion piece that says, does location tracking hurt relationships?
-And that's what it's about. So it's a survey says roughly about
-anybody under 35 seems to think that it's no big deal.
-But people over 35 say they would do it kind of briefly if they were going
-somewhere dangerous or they're going to concert trying to find someone.
-So it's an age difference because the younger generation is used to this and
-used to the location tracking. You have Snapchat where they're already
-like tracking, tracking each other. So it's an age, a really an age thing
-when it comes to tracking. Totally.
-My younger brother, he and his friends all share their locations with each
-other. For me, it's just family.
-I was the only one of my group of girlfriends who didn't do it.
-I just I don't like it. I don't think you need to know where
-everybody is. If someone's traveling to your point, or
-you're at a space and you can't find each other, all share it for a certain
-amount of time. But we don't need to all know where we
-are. I'm I'm fine with it.
-I know it's weird. I know it's weird, I am.
-I will track my children until they're off the family plan and when they pay
-for their own phone. That's so funny.
-I don't know, it's going to be a long time.
-Yes it will.
+Alexis Christoffers, you have some of them for
+us. You're taking the chair? I'm taking the chair, the BTW chair. I'm
+in the BTW pet. I love it. Let's begin with the growing business of giving pets
+a good death. This is from the Bloomberg. Mhmm. So people are spending a lot of
+money on giving their pets really the equivalent of hospice care that you would see a
+human get. Like, so the end of life care. Okay. And they're spending big to do this, like
+thousands of dollars. There are pet death doulas now, specialized vets. This is a whole booming
+business. And, you know, also to keep your pet alive, folks are Oh my gosh. So much money. A lot of money. Get this surgery. Peptide
+injections, oncology treatments, red light therapy treatments. I mean, these are thousands of dollars. There is
+such a thing as pet insurance. Yes. I've heard I've heard it's not worth
+it. I don't mean to editorialize, but I've I've done the math on a napkin. So lot of the time, this is truly
+out of... An out of pocket expense, but a lot of people say you can't put
+a price tag on your pet. Have you talked to Tom Keene about kennel
+feed? I did talk to him. You can't pay price on those two. I
+feel like it's a big one. Alright. Let's move on to a Wall Street
+Journal report. Enough said there. Enough said there. Spare tires are disappearing from cars, and drivers
+are finding out about it at the most inoperable happening? How are they disappearing? Yeah. So,
+basically, of course, you know what's gonna happen when it's raining and you have a flat
+tire and on the side of the road. I call AAA. That's what I do. I think that's what
+most of us do. But... And here's what I'm saying. When you buy the car, they
+should tell you up front, hey. By the way By the way. Don't have a donut.
+You don't have a spare tire or a donut in your car. Here's why. The 2025
+model year actually marked the first time the majority of new cars didn't come with a
+spare tire. This is crazy. Saying this is because the equipment and this tire itself, if
+you take it out, it allows for minus minuscule gains in fuel economy. Wow. Which I
+guess means everything. Yeah. To a lot these automakers. And it also allows you to have
+more space, like in the trunk. Sure. But hybrid cars or electric cars, they do take
+up more space because the battery takes up more space Huge. In the car. So you
+don't get the spare automatically in a hybrid or an electric vehicle if you didn't know
+that already. The other thing to learn on this show. Well, this actually happened to me. I have
+to be honest with you. I don't know. What happened? Because I... This is... I don't have the... I have a 2013. Okay? And so those I'm with you. I keep...
+I hold on to my car. It's paid off. Know. Yeah. It's paid off. But I had a flat.
+I went to the back, and there was no tire. There was an air pump, but
+I couldn't do anything with the air pump because it was... You have an older model,
+so I'm confused as to what confused too. But, yes, AAA came to my rescue. AAA. I've tried I've tried to do it since
+driver's ed. I think we had to do To to change a tire? I I think it's
+one of those life skills. You should learn it. You learn to swim, learn to change a tires. Dark and in the
+rain, though. Yeah. I know. My husband tried to teach me just Didn't stick. Triple a. Triple a? Okay. Alright. We're gonna
+do a hard turn and talk lobster salad. Oh, this is from Alright. Washington. I've been waiting
+for this. So the lobster salad debate has the Internet
+questioning the dining rule. So this article asks the question, what can you really order when
+you're someone's guest, when someone else is paying for your meal? Yes. So according to the Washington Post, longtime columnist
+Ms. Manners, if you're a guest at a restaurant, you should not order the most expensive
+thing on the menu. If you're not sure what to order, simply be considerate of whoever
+is picking up the tab. Here's what happened. This is why this debate was sparked. So
+Nikki Hilton Rothschild Hotel heiress. Yes. Exactly. Yes. Recall the situation on a
+recent podcast where she offered to buy her nanny lunch, and she gave her nanny the
+menu to an LA, swanky LA restaurant. And the nanny said, I'll have the cold lobster
+salad. Now I'm just gonna point out it was not the most expensive thing on the
+menu. No. And she didn't order the caviar option. Wow. And so there was a lot of slack
+going, why did the nanny order the lobster salad? I don't know. I think if you
+don't want her to order the lobster salad, don't give her the menu. Oh, you should order for her. Right. Say, these are your choices. Like, what
+would you like? Oh, interesting. Saying the menu. It's like a tease. You're
+dangling something in front, and you're like, you can't critics are saying, listen.
+You have to think about who it is who's offering it to you. Yes. You know?
+Is it is it billionaire hotel heiress. Yeah. I think she could swing the lobster probably could. How has this all
+resolved itself? Has she apologized? I mean, She's come out since then. Yeah.
+She has. She has. Because she got a lot of backlash. Boy, did she. Let's finish Last one. With
+the New Times sixty five year. 65 most stylish people of 2026. David Gura,
+you're Not on I I fit it for David. I denominate David. No. One
+of them, I I don't I don't know if you're gonna get it. There was a
+business guy on here. Okay. A big business guy. Mark Zuckerberg. Mark Zuckerberg. I don't know. He's in the T shirts.
+He's in the $100 T shirt. Those are no I don't know. His meta
+glasses like that. Chain. Here's what I like. Wait. Knicks fans? Which
+Knicks fans were in it. Oh, yeah. They were just showing Knicks fans. They were a
+collective most stylish. Oh, of course. This isn't a most... The best dressed list. This is
+more... Sort of most stylish. Style. Wait. So that puts us on the list. This is great. Thank
+you. I actually went out the night they won out onto the crazy wild streets of
+New York City Yes. Where fans were out there in their orange and their blue, dazzled,
+bedazzled. So lots of style out there. But, also, I have to call out Jamie Ding.
+I don't know if you remember if you know him by name. This is the Jeopardy
+contestant who went on a 31 show, like, Winning Street. Yes. Yes. He was so much
+fun to watch. I was totally enthralled, and he would wear orange and black in some
+way every day. Why? His alma mater, Princeton. Also on the list, in the moments, we
+have Bob Dylan, that oversized black hoodie. He Pope neither. When he went to the Pope.
+Justin Trudeau and also Gustavo. Well, Justin Trudeau, of course, the former Canadian prime minister now
+dating Katy Perry. So now he makes the most stylish list. Yes. And Gustavo Dudamel. Our conductor. Conductor of the New York harmonic. The new
+new harmonic... Oh, Philharmonic. He's got those curls. Yes. Kinda bounce as he conducts. The figure. Stylish. We were lucky to get
+him from Los Angeles. Happy to do so. For sure. Alexis, thank you very... How'd she
+do? She did amazing. This was fun.
 
 </details>
