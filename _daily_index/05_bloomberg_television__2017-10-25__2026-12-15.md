@@ -1,11 +1,74 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-13T20:05:53Z
-Date range: 2017-10-25 -> 2026-12-13
+Generated at (UTC): 2026-12-15T20:07:59Z
+Date range: 2017-10-25 -> 2026-12-15
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-15 | 01_Videos/Bloomberg Television/Where Ares Sees Real Estate Opportunity.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/What to Expect From Trump-Xi Dinner at G20.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/USTR Greer on China Trade Truce, Canada and Mexico Talks.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/US-India Trade Deal at G20, Oracle Fails to Dispel AI Worries.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/US Not Sure If China Trade Truce Will Be Extended.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Turkey Nears F-35 Deal, Eisenkot Moves to Reverse Netanyahu Agenda in Israel.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Trump Says Turkey Agreed to Offload S-400s to Get US F-35s (Full Q&A).md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Trump Hosts Xi, Tech Leaders at G20 Banquet.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Trump Focuses G20 on China After Trade Deals With India, Vietnam.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Trump Elevates Xi to G20 Spotlight, Bitcoin Falls Below $44K.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Trump Elevates Xi to G20 Spotlight While Sidelining US Allies.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Stocks Rise After Oracle Results; G-20 Summit Day 2.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Starlink Sets Its Sights on the Wireless Market.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Retail Favorites Have Further to Fall Market Analysis.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Putin’s Defense of War Gets Heavy Pushback at G20.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Private Credit’s Next Big Test.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Oracle’s Cloud Boom Meets Nvidia’s AI Jitters.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Kazakhstan, Uzbekistan Pledge Funds to Trade Route, Trump Says (FULL Q&A).md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Inside the Birkin Fund That Returned 24%.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/G20 Summit Turkey Wins F-35 Pledge From Trump.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Bull Market Will Celebrate Fifth Anniversary in 2027 Mahn.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Brazil, Canada, Mexico to Form Group to Counter Trump Influence.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12152026.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Bitcoin Falls Below $45K, Crypto Security, New Congress.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Australia Hit by Wave of Cyberattacks.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Alibaba's Links To Megaspeed & PepsiCo's CEO's Wife Joins Meeting.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/AI’s ‘Weaker Players’ Face Default Risk, PGIM’s Peters Says.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/AI Optimism Meets Job Cuts.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Xi Arrives in Florida for G20 Amid US-China Chip Tensions.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/World Leaders Meet at Trump’s Doral.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Why Aluminum’s Tightness May Persist.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Wall Street Doubles Down on Anthropic.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Trump, Xi at Odds Over Tariffs as G20 Begins.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Trump May Act Over Houthi Attacks on Saudi, Netanyahu Vows to Fight On Amid Israel Protests.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Trump Hosts G20 Summit at Florida Resort.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Trump Delivers G20 Opening Remarks, Says He's Joined by World's Greatest Leaders.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Tech Propels Stocks Higher to Kick Off Busy Week.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Stocks Rise Ahead of Busy Week; OpenAI’s New Model Wins Praise; Trump Hosts G20.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Stocks on Lookout for Capitulation Event Market Analysis.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Senators Want to Crackdown on Nvidia Exports WAPO.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Sen. Johnson Weighs Congress’s Final-Week Agenda.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Oracle Reports Revenue That Tops Estimates on Cloud Demand.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/OpenAI Will Let Users Control Computers by Voice at Human Speed.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/New OpenAI Model Off to Strong Start, Busy Week for Central Banks.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Modi, Carney Reset India-Canada Ties with Trade, Defense Pacts.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/McHenry Lutnick’s Cabinet Future Is an ‘Open Question'.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Liberty Media’s Future After John Malone.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/KKR Warns of Tougher Markets in 2027.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Key Risks to the Global Economy for 2027.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Jane Street Emerges as Force to Be Reckoned With in Retail Options Trading.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/India Secures Canada Trade Pact, Hopes Fade for US Deal at G20.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Harman Says Zelenskyy’s G20 Exclusion a ‘Tragic Mistake’.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/G20 Leaders Push for Russia-Ukraine Peace, Warn on AI.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/G20 Diplomacy Begins & Meta Hit By Outages.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Finland's Stubb on Russia-Ukraine War, China, Energy.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Finland's Stubb If We Blink or Flinch With Russia, We're In Trouble.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/ETF 'Albums of the Year,' 3x Funds Arrive, Goldman's Rise.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Eight Ways The Global Economy Could Be Upended In 2027.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/China's Xi Talks With EU, Merz as Trump Hosts G20.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/China Stocks Drop as Selloff Overshadows Policy Pledges (dsIAqpMVThA).md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12142026.md
+- 2026-12-14 | 01_Videos/Bloomberg Television/Asian Stocks Rise on Tech Rebound.md
 - 2026-12-13 | 01_Videos/Bloomberg Television/Why High Prices Aren’t Stopping Holiday Shoppers.md
 - 2026-12-13 | 01_Videos/Bloomberg Television/Why American Beef Prices Keep Going Up.md
 - 2026-12-13 | 01_Videos/Bloomberg Television/Vance’s Globalism Remarks Set Tone for G20 Summit.md
