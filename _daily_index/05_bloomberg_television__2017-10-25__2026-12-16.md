@@ -1,20 +1,50 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-15T20:07:59Z
-Date range: 2017-10-25 -> 2026-12-15
+Generated at (UTC): 2026-12-16T20:08:44Z
+Date range: 2017-10-25 -> 2026-12-16
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-16 | 01_Videos/Bloomberg Television/What's Really in the Deals Trump Reached at the G20.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Trump’s G20 Takeaways China, Trade and Ukraine.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Trump-Xi Talks Yield Little Progress on Trade & AI.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Trump Warns Against Pushing Nvidia’s Huang to China.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Trump Says He Wasn't Positive or Negative on Putin.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/The Biggest M&A Drivers for 2027.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Tech Leads Stock Recovery; Huang Faces New Affair Reports; Trump-Xi Chip Talks.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Strong Stocks Rebound Is No Green Light Market Analysis.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia's Huang Admits to More Affairs, NY Times Reports.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Turmoil Deepens as AI Stocks Rebound.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Shifts Some Responsibilities of Healthcare VP in Huang Scandal Fallout.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Cooperate’ on Chips.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Loses Half Its Value From Peak as Huang Scrutiny Deepens, Fresh Cyberattacks Hit Global Firms.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/KPMG’s Diane Swonk on Inflation, Economic Outlook.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Elon Musk Wants to Be Your Phone Carrier After Conquering Space.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12162026.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Avantor CEO Addresses Investor Concerns.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Apple, Micron Sign $8.5 Billion Deal to Develop Memory in US.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Analyzing Lutnick’s Political Future.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/AI Guardrails in Focus as Trump Hosts Xi for Post-G20 Dinner.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Xi Says China Ready to Cooperate on AI, Energy.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Where Ares Sees Real Estate Opportunity.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/What to Expect From Trump-Xi Dinner at G20.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Wall Street Cuts 2027 Forecasts as Market Selloff Deepens.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/USTR Greer on China Trade Truce, Canada and Mexico Talks.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/US-India Trade Deal at G20, Oracle Fails to Dispel AI Worries.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/US Not Sure If China Trade Truce Will Be Extended.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Turkey Nears F-35 Deal, Eisenkot Moves to Reverse Netanyahu Agenda in Israel.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Trump, Xi to Discuss AI Safety.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Trump Takes Questions From Press at G20.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Trump Says Turkey Agreed to Offload S-400s to Get US F-35s (Full Q&A).md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Trump Says Nvidia's Board Was Right to Bring Back Huang as CEO.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Trump Hosts Xi, Tech Leaders at G20 Banquet.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Trump Focuses G20 on China After Trade Deals With India, Vietnam.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Trump Elevates Xi to G20 Spotlight.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Trump Elevates Xi to G20 Spotlight, Bitcoin Falls Below $44K.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Trump Elevates Xi to G20 Spotlight While Sidelining US Allies.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Stocks Rise After Oracle Results; G-20 Summit Day 2.md
@@ -23,13 +53,19 @@ Date range: 2017-10-25 -> 2026-12-15
 - 2026-12-15 | 01_Videos/Bloomberg Television/Putin’s Defense of War Gets Heavy Pushback at G20.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Private Credit’s Next Big Test.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Oracle’s Cloud Boom Meets Nvidia’s AI Jitters.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Oracle Surges 10% as AI Demand Drives Cloud Revenue Growth  Closing Bell.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Kazakhstan, Uzbekistan Pledge Funds to Trade Route, Trump Says (FULL Q&A).md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Inside the Birkin Fund That Returned 24%.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Goldman to Top US Equity Sale Ranks as Fees Fall Short of Record.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/G20 Summit Turkey Wins F-35 Pledge From Trump.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Crypto Depressed, Conviction Still Holds Sharplink CEO.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/China's Xi Says Energy Landscape Is Undergoing Profound Change.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Bull Market Will Celebrate Fifth Anniversary in 2027 Mahn.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Brazil, Canada, Mexico to Form Group to Counter Trump Influence.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/BP CEO Hard To Envision a World With Less Volatility.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12152026.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Bitcoin Falls Below $45K, Crypto Security, New Congress.md
+- 2026-12-15 | 01_Videos/Bloomberg Television/Bitcoin Faithful Lose Their Religion, Cash Out.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Australia Hit by Wave of Cyberattacks.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Alibaba's Links To Megaspeed & PepsiCo's CEO's Wife Joins Meeting.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/AI’s ‘Weaker Players’ Face Default Risk, PGIM’s Peters Says.md
