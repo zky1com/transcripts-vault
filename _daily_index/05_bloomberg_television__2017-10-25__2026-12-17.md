@@ -1,11 +1,37 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-16T20:08:44Z
-Date range: 2017-10-25 -> 2026-12-16
+Generated at (UTC): 2026-12-17T20:11:41Z
+Date range: 2017-10-25 -> 2026-12-17
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-17 | 01_Videos/Bloomberg Television/We Wanted Many Companies Blacklisted, Trade Team Waited, Says Lutnick.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/US Housing Starts Fall as High Mortgage Rates Dampen Demand.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/US Commerce Secretary Lutnick’s Opening Statement to Senate Panel.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/UK's Burnham Plans to Make Major Changes to the British Constitution.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Trump Vetoes Latest Epstein Files Transparency Bill.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Trump Vetoes Epstein Files Bill, Lutnick Faces Nvidia Grilling.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Trump to Appeal New Epstein Law After Veto Fails.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Trump Is 'Advocating for Putin,' Says Former NATO Commander Clark.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Senator Kennedy to Lutnick So Biden 'Ate Your Homework'.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Sen. Tillis Presses Lutnick on H200 License Approvals.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Sen. Kennedy Asks Lutnick 'So President Biden Ate Your Homework'.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Secretary Lutnick Says Huang Should Not Be Indicted.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Nvidia Shares Rally After Lutnick Hearing.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Nvidia Proposes Revenue-Sharing Terms to Cloud Providers.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Lutnick Strikes Combative Tone Ahead of Chips Hearing.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Lutnick Defends Repeal of 'AI Diffusion Rule'.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/End of the Road for Vision Pro + Apple’s AI Features Delay  Power On with Mark Gurman.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Congress Faces Defense Spending & FISA Bill Deadlines.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Burnham's 10-Year Vision for UK, Stocks Rally on Wave of AI Deals.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12172026.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Bessent Was Wrong About Megaspeed, Blacklist Says Lutnick.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Anthropic Seeks $17B Financing Deal for Nvidia Chips.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/AI Deals Give Stocks a Shot at Stability Market Analysis.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/AI Deals Frenzy Fuels Stock Rally.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/What's Really in the Deals Trump Reached at the G20.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Trump’s G20 Takeaways China, Trade and Ukraine.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Trump-Xi Talks Yield Little Progress on Trade & AI.md
@@ -14,20 +40,31 @@ Date range: 2017-10-25 -> 2026-12-16
 - 2026-12-16 | 01_Videos/Bloomberg Television/The Biggest M&A Drivers for 2027.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Tech Leads Stock Recovery; Huang Faces New Affair Reports; Trump-Xi Chip Talks.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Strong Stocks Rebound Is No Green Light Market Analysis.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Shrinking Number of Targets In The ‘Deals Oil Patch’.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Sen. Welch Says Lutnick Should Lose His Job.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Riggleman Says Accountability May Extend Beyond Lutnick.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia's Huang Admits to More Affairs, NY Times Reports.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Turmoil Deepens as AI Stocks Rebound.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Shifts Some Responsibilities of Healthcare VP in Huang Scandal Fallout.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Cooperate’ on Chips.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Nvidia Loses Half Its Value From Peak as Huang Scrutiny Deepens, Fresh Cyberattacks Hit Global Firms.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Micron Surges 8% on $8.5 Billion Apple Partnership as Chip Stocks Rally  Closing Bell.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Lutnick to Face Senate Panel on Nvidia; AI Buildout’s 2027 Outlook.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/KPMG’s Diane Swonk on Inflation, Economic Outlook.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/It's Not a Great Time to Bring Companies to Market, Says Barclays' Turturici.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/How Much Should AI Be Used in Schools.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/FULL SHOW Balance of Power Early Edition 12162026.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Elon Musk Wants to Be Your Phone Carrier After Conquering Space.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Brink of $5T Year, $36B Cigarette Bid, 2027 Outlook.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12162026.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Avantor CEO Addresses Investor Concerns.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Apple, Micron Sign $8.5 Billion Deal to Develop Memory in US.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/Analyzing Lutnick’s Political Future.md
+- 2026-12-16 | 01_Videos/Bloomberg Television/Amex’s Exclusive $5,000 Black Card to Get Enhanced Perks in 2027.md
 - 2026-12-16 | 01_Videos/Bloomberg Television/AI Guardrails in Focus as Trump Hosts Xi for Post-G20 Dinner.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Xi Says China Ready to Cooperate on AI, Energy.md
 - 2026-12-15 | 01_Videos/Bloomberg Television/Where Ares Sees Real Estate Opportunity.md
