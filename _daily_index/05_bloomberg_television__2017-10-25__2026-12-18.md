@@ -1,11 +1,34 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-17T20:11:41Z
-Date range: 2017-10-25 -> 2026-12-17
+Generated at (UTC): 2026-12-18T20:07:10Z
+Date range: 2017-10-25 -> 2026-12-18
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-18 | 01_Videos/Bloomberg Television/Yen Stuck as Ueda Fails to Out-Hawk Fed Analysis.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Why BC Partners Walked Away from Liv Golf Deal.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Where Real Estate Investors See Opportunity.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Sen. Rounds Questions Lutnick’s Chip Control Timeline.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Sen. Ricketts Seeks More Testimony on Megaspeed Timeline.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Sen. Gallego Calls Lutnick Testimony a ‘Cover-Up’.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Salesforce’s Million Dollar Defense Bet.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Rep. Trahan Proposes New Guardrails for Frontier AI.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Nvidia Chip Scandal Reveals Deepening Rifts in Trump’s Cabinet.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Micron Tempers AI Optimism, Novo's New Obesity Shot Gets US Nod.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Micron Outlook Derails Wall Street Rally.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Lutnick, Senators Point Blame at Tense Hearing.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Lutnick Hearing Exposes Cabinet Rifts on China Chip Curbs.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Israel’s New FM Visits UAE, Eisenkot to Meet Trump in Florida, BOJ Hikes to 31-Year High.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Goldman’s Kaplan on Fed Policy, US Economy, AI Impact.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Dan Ives Sees Tech Stocks ‘Way Disconnected From Fundamentals’.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/BOJ Hikes Rates to 30-Year High.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/BOJ Hikes Rate to Highest Since 1995; Micron Disappoints  Daybreak Europe 12182026.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12182026.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/AI Rally Accelerates as Chip Stocks Stage Historic Comeback.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/AI Optimism Fuels Tech Rally, Micron's 2Q Guidance Underwhelms.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Yardeni Sees Bull Market Continuing Into 2027.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/We Wanted Many Companies Blacklisted, Trade Team Waited, Says Lutnick.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/US Housing Starts Fall as High Mortgage Rates Dampen Demand.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/US Commerce Secretary Lutnick’s Opening Statement to Senate Panel.md
@@ -16,14 +39,21 @@ Date range: 2017-10-25 -> 2026-12-17
 - 2026-12-17 | 01_Videos/Bloomberg Television/Trump Is 'Advocating for Putin,' Says Former NATO Commander Clark.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Senator Kennedy to Lutnick So Biden 'Ate Your Homework'.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Sen. Warren Wants to Hear from Bessent, Rubio on Nvidia.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Sen. Tillis Presses Lutnick on H200 License Approvals.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Sen. Kennedy Asks Lutnick 'So President Biden Ate Your Homework'.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Secretary Lutnick Says Huang Should Not Be Indicted.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Nvidia Soars After Lutnick Testimony, Congress Overrides Epstein Bill Veto.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Nvidia Shares Rally After Lutnick Hearing.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Nvidia Proposes Revenue-Sharing Terms to Cloud Providers.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/New York or Nowhere Co-Founder on Growth Strategy.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally  Closing Bell.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Micron Sales Forecast Underwhelms Investors.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Lutnick Strikes Combative Tone Ahead of Chips Hearing.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Lutnick Shifts Blame for Chip Control Gaps In Questioning  (Full Testimony).md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Lutnick Defends Repeal of 'AI Diffusion Rule'.md
+- 2026-12-17 | 01_Videos/Bloomberg Television/Lutnick 'Evaded Responsibility' in Testimony, Says Panetta.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/End of the Road for Vision Pro + Apple’s AI Features Delay  Power On with Mark Gurman.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Congress Faces Defense Spending & FISA Bill Deadlines.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Burnham's 10-Year Vision for UK, Stocks Rally on Wave of AI Deals.md
