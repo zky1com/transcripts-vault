@@ -1,15 +1,36 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-18T20:07:10Z
-Date range: 2017-10-25 -> 2026-12-18
+Generated at (UTC): 2026-12-19T20:06:23Z
+Date range: 2017-10-25 -> 2026-12-19
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-19 | 01_Videos/Bloomberg Television/‘Avengers’ and ‘Dune’ Fuel Box Office Revival.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Wall Street Week  Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/US Chip Export Controls Face Mounting Scrutiny Amid Nvidia Controversy.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Trump’s Asia Policy Raises Questions for US Allies.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/The Big Problem With the US Housing Market.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Sofar Sounds Looks to Expand Global Concert Footprint.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers (CgitVWN4iqE).md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Luigi Mangione Sentenced to 35 Years in Prison, Faces State Murder Trail.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/How Struggling Cities Become Investable Again.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Gensler Rethinks Offices, Housing and Public Spaces.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Esiri Brothers Bring Virginia Woolf to Nigeria.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Can Trump Sustain His Embrace of Xi.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/By The Way Headlines You May Have Missed (V53E6JyTWJs).md
+- 2026-12-19 | 01_Videos/Bloomberg Television/Burnham Faces Questions Over Sweeping UK Reform Plan.md
+- 2026-12-19 | 01_Videos/Bloomberg Television/AI Investment Cycle Faces Financing and Returns Concerns.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/‘Don’t Get Shaken Out’ When Volatility Hits Colas.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Yen Stuck as Ueda Fails to Out-Hawk Fed Analysis.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Why BC Partners Walked Away from Liv Golf Deal.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Where Real Estate Investors See Opportunity.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/What It Takes to Mint Millionaire Entrepreneurs.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Wall Street Rally Broadens as Consumer & Energy Stocks Lead.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/US Stocks Extend Gains on AI Optimism.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Senate Prepares to Work Through Weekend.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Sen. Rounds Questions Lutnick’s Chip Control Timeline.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Sen. Ricketts Seeks More Testimony on Megaspeed Timeline.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Sen. Gallego Calls Lutnick Testimony a ‘Cover-Up’.md
@@ -18,16 +39,26 @@ Date range: 2017-10-25 -> 2026-12-18
 - 2026-12-18 | 01_Videos/Bloomberg Television/Nvidia Chip Scandal Reveals Deepening Rifts in Trump’s Cabinet.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Micron Tempers AI Optimism, Novo's New Obesity Shot Gets US Nod.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Micron Outlook Derails Wall Street Rally.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Magnolia Bakery's Recipe for Success.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Lutnick, Senators Point Blame at Tense Hearing.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Lutnick Hearing Exposes Cabinet Rifts on China Chip Curbs.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Lutnick Hearing Exposes Cabinet Rift.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/JD Sports CEO on Shopping Trends, Retail Outlook.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Israel’s New FM Visits UAE, Eisenkot to Meet Trump in Florida, BOJ Hikes to 31-Year High.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Hill Says Nvidia Chip Investigation Is Not Over.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Gopuff CEO on Partnership With Influencer IShowSpeed.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Goldman’s Kaplan on Fed Policy, US Economy, AI Impact.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Everything Has Changed in Wealth Management Shalett.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Esper Says China Is Getting Access to Advanced US Chips.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Dan Ives Sees Tech Stocks ‘Way Disconnected From Fundamentals’.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxing’.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/BOJ Hikes Rates to 30-Year High.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/BOJ Hikes Rate to Highest Since 1995; Micron Disappoints  Daybreak Europe 12182026.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12182026.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally  Closing Bell.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/AI Rally Accelerates as Chip Stocks Stage Historic Comeback.md
 - 2026-12-18 | 01_Videos/Bloomberg Television/AI Optimism Fuels Tech Rally, Micron's 2Q Guidance Underwhelms.md
+- 2026-12-18 | 01_Videos/Bloomberg Television/Affordability, AI and What’s Next for Sen. Jim Justice.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/Yardeni Sees Bull Market Continuing Into 2027.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/We Wanted Many Companies Blacklisted, Trade Team Waited, Says Lutnick.md
 - 2026-12-17 | 01_Videos/Bloomberg Television/US Housing Starts Fall as High Mortgage Rates Dampen Demand.md
