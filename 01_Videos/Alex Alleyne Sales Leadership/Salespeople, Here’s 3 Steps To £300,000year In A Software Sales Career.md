@@ -1,0 +1,48 @@
+---
+title: "Salespeople, Here’s 3 Steps To £300,000/year In A Software Sales Career"
+people_mentioned: []
+channel: "Alex Alleyne | Sales Leadership"
+channel_id: "UCjcV0TUZj_X6JzBHXksN9mA"
+video_id: "C0RfpFf5hBQ"
+url: "https://www.youtube.com/watch?v=C0RfpFf5hBQ"
+publish_date: 2023-10-01
+publish_timestamp_utc: "2023-10-01T18:00:05Z"
+duration: "9:11"
+duration_seconds: 551
+views_at_import: 316
+transcript_language: "asr-en"
+has_captions: null
+transcript_status: "done"
+word_count: 1491
+content_type: ""
+delivery_mode: ""
+broad_category: ""
+subcategories: []
+series_name: ""
+episode_id: ""
+primary_person: ""
+host_names: []
+interviewer_names: []
+interviewee_profiles: []
+speaker_profiles: []
+organizations_mentioned: []
+locations_mentioned: []
+tools_mentioned: []
+companies_mentioned: []
+topics: []
+tags: []
+---
+
+
+
+
+
+
+## Full Transcript
+
+<details>
+<summary>Click to expand full transcript (1491 words)</summary>
+
+there are Limitless opportunities right now to build true wealth through your corporate career but most professionals fail to recognize them in this video I'll break down a three-step process you can take to realize three hundred thousand or more in earnings through your corporate career let's get into it we're currently in an unprecedented era especially when you consider the current state of the economy the game has changed it's no longer just about working hard and climbing the ladder to truly accelerate your career you need to play chess with your career by making the right moves at the right time the corporate professionals who are able to reach high six or even seven figure incomes all understand and Implement Three core principles first they choose to be in the right Industries and roles that offer massive growth potential second they obsessively develop unique and valuable skill sets as well as purposefully building key connections and personal brand equity and third they meticulously position themselves to capitalize on liquidity events that can lead to life-changing payouts I'm going to break down exactly what each of these three principles are and how you can start applying them in your own career immediately my goal is to provide an actionable career blueprint that takes you from where you are right now to exceed in three hundred thousand in annual income within the coming years if you follow this plan you'll actually be shocked at how quickly you can transform your own impotential so let's Dive Right In step number one choose an infinite growth Market the first principle is that you need to pick an industry and segment that offers massive and uncapped growth potential over the long term this is one of the most underrated yet critical aspects of building substantial wealth through a corporate profession imagine you have two people you've got personality and you've got person B both people have an equal work effort level of intelligence communication skills and perseverance the only difference is that person a decides to build their career in a market segment that offers unlimited potential while person B chooses a traditional path that has intrinsic growth limitations in this scenario person a is always going to advance ahead of person B and reach higher income levels simply by virtue of the fact that they're in a role that has uncapped upside now you might be wondering what are some examples of Industries and segments that offer this type of uncapped potential the number one option is to be in a technology focused role as specifically in a software or SAS sales position the reason this offers so much potential is that the management consulting firm McKinsey and company estimates the total Global software Market will reach over one trillion dollars by the year 2030. it's just absolutely staggering growth and so when you think of being in a market segment that is projected to grow at that time per Pace over the next decade you only need to obtain a microscopic piece of that trillion dollar pie in order to build substantial wealth whereas if you look across the corporate landscape there's a large portion of professionals working in segments that have very limited growth they're limited by their Market size and this includes Industries like Automotive printers copiers resellers and various different Business Services even fast growing Industries like real estate and property just can't compare to the exponential pace of growth in the software sales sector this Dynamic also applies both if you're an individual contributor in cells or even if you aspire to read sales leadership so the first step is ensuring that you're in a role that is a part of a total addressable Market with near unlimited potential over the next 10 years and if you'd like a bit of support with making that transition into software sales we'd be more than happy to help we can transition salespeople from traditional backgrounds in B2B into a multi-six figure software sales career within 60 days or less even if you don't have any previous Tech experience or a University degree so check out the description section underneath this video and click on the link that will take you through to scheduler free call with us to explore this in a little bit more detail and while you're at it please make sure you give this video a like in Step number two you now need to develop unique skills and build brand equity once you've chosen a high potential industry the second principle is to be very deliberate about choosing roles that will enable you to develop unique and valuable skills as well as expanding your Professional Network and brand equity when considering a new job opportunity you need to think about this through two lenses the first lens is skill acquisition how will this specific role help me to obtain the skills that will uniquely position me and put me in a position to unlock future career options you have to work backwards from the end goal that you've got in your mind whether that's becoming a chief Revenue officer a CEO or even starting your own company one day plot out what skills and competencies you're going to need to develop over time in order to reach that angle then look for roles that while maybe not perfect fits in the short term will incrementally build that skill set and take you one step closer towards that desired career end stay in the future too many professionals take roles solely based on compensation or title without considering the skills developed you have to be willing to sacrifice short-term gains for the long-term skill acquisition the second lens of thinking about this is building your brand equity which is your reputation both internally at your company and externally to the market this brand Equity will enable you to expedite your career growth through an expanded Professional Network you need to be deliberate about increasing your exposure to key leaders Executives and decision makers you need to look for opportunities to take on projects or roles that give you visibility with people who can impact your career trajectory at the same time you need to purposefully develop your external brand and Market reputation consider what you want to be known as as an expert in your instructor your network and your content accordingly managing your brand Equity will pay dividends in terms of opening up more career opportunities that align with your aspirations it also establishes you as a recognized thought leader which provides optionality if you ever want to write a book or start a business or maybe even go independent one day so in summary be ultra intentional about choosing roles that will expand your skills and connections which will then enable you to advance much more quickly you never want to stay stagnant and step number three Target liquidity events the third principle is that you need to get yourself in a position to capitalize on a liquidity event that will allow you to realize significant wealth from your Equity ownership this usually comes in the form of an IPO where a private company decides to go public by offering shares on the stock market it can also come from an acquisition from a private Equity company or a venture capital firm in both scenarios shareholders who own private stock are able to convert that ownership into realized wealth during that transaction people are often made millionaires overnight simply by being in the right company when this liquidity event occurs there are two paths to pursue this the first one is by joining the right growth stage company obtaining shares and then positioning yourself to maximize your Equity upside when the exit actually happens the second is by starting your own business you would then maintain control and have the ability to steer your company towards an IPO or acquisition at the optimal time either way if you follow the first two principles you'll obtain the industry experience the skills and connections to recognize when one of these opportunities arises and you'll be ready ready to maximize the outcome when it does it can often be a challenge to unpack the type of company primed for a liquidity event so if you could benefit from some form of assistance with this we're more than happy to help you can schedule a call Simply by clicking the link in the description box below and we can walk you through the blueprint now in summary there are three core principles to building significant wealth through your corporate career choose a high growth industry develop unique skills and brand equity and Target liquidity events make deliberate career choices through this framework to put yourself on the fast track to a 300K plus income in record break in time
+
+</details>

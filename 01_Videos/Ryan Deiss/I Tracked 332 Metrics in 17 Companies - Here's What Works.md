@@ -1,0 +1,48 @@
+---
+title: "I Tracked 332 Metrics in 17 Companies - Here's What Works"
+people_mentioned: []
+channel: "Ryan Deiss"
+channel_id: "UCt575Zd9Tbj4G5zWYS3bd2Q"
+video_id: "u-T7YNKHXoY"
+url: "https://www.youtube.com/watch?v=u-T7YNKHXoY"
+publish_date: 2025-01-19
+publish_timestamp_utc: "2025-01-19T17:05:00Z"
+duration: "8:31"
+duration_seconds: 511
+views_at_import: 9815
+transcript_language: "en"
+has_captions: null
+transcript_status: "done"
+word_count: 1679
+content_type: ""
+delivery_mode: ""
+broad_category: ""
+subcategories: []
+series_name: ""
+episode_id: ""
+primary_person: ""
+host_names: []
+interviewer_names: []
+interviewee_profiles: []
+speaker_profiles: []
+organizations_mentioned: []
+locations_mentioned: []
+tools_mentioned: []
+companies_mentioned: []
+topics: []
+tags: []
+---
+
+
+
+
+
+
+## Full Transcript
+
+<details>
+<summary>Click to expand full transcript (1679 words)</summary>
+
+my company's tracked 332 different metrics over the last year and in this video I'm going to show you the three that made the biggest impact on our sales and profit over the last 12 months so that you can start tracking them in your business too now if you don't know who I am my name is Ryan dice my partners and I manage 17 companies across our $200 million Holding Group so what I'm going to give you now are three of the right metrics that I believe will apply to any business and if you hang around until the end I'll give you a bonus fourth metric that just might be the most powerful one of all and also tell you how you can access the same company scorecard template that we use to keep track of all of these different metrics and kpis we got a lot to cover so let's get into it offers made how many offers did we make to our list from a marketing perspective and how many offers did our sales team make when they were talking to prospects now this one might seem a little bit obvious but we found that this really was the golden metric I mean out of all of them like this was really kind of the one that made the biggest difference you might have heard the expression nothing happens until something is sold that's true but the reality is that nothing is sold until an offer is made and the problem that we were facing is that the first half of the year um what we were really tracking and what we were optimizing for mostly was conversion rate and so what we were finding is that on the sales side if a salesperson didn't feel like a prospect was ready to close right now they simply didn't buy B to make an offer they would just kick the can and similarly the marketing teams enjoyed bragging about the amazing conversion rates they were seeing as well as the incredibly High engagement rates of our email list the problem is the sales overall were below Target so what's the point of high conversion rates and what's the point of all of this engagement if you're still missing your sales goals so that's when we had a crazy idea what if we just made more offers the fear and kind of what some people thought myself included was if we optimize for offers made you know our sales and marketing teams they're going to flip the script and they're basically just going to start spamming you know unqualified leads they're going to start making offers uh to prospects that just aren't qualified that that that just aren't ready and I will freely admit this is a risk okay this is a risk now fortunately our people happen to have a soul and they also that you know they know better they they still don't want to have a ludicrously low conversion rate uh and so it what it did is it just simply introduced of balance a and so we still had conversion rate as one of the metrics that we were tracking but when we added offers made to it now all of a sudden we saw conversion rates dip a little bit but we saw Revenue go up dramatically so are you tracking the number of offers that you are making if not you might want to do that okay the second high impact metric that we pulled out of the last 12 months was engaged leads just about every scorecard for just about every business that we were running one of the metrics that the marketing teams were held accountable to is how many total leads or how many new leads that you did you generate we were encouraging our marketing team to just focus on the new which is really really really expensive acquiring New Leads is one of the most expensive things that you'll do as opposed to focusing on re-engaging the leads that we already have which is cheap and in many cases even free so we changed it up we said yep we do want to try you know we're still going to track New Leads we're not going to do away with that one but we want to balance it with how many engaged leads so we would define an Engaged lead is anybody who clicked on a Content Link in an email maybe they replied uh to an email or maybe they consumed content on our site for 30 seconds or longer we would deem any of them to be uh engaged and if they had done that in the previous 7 days we would call them engaged so obviously any new lead would be engaged but also any quote unquote old lead who we got to re-engage through sending him additional content through improved nurture series things like that well they got added to the list as well and so the result was the marketing team got really good at re-engaging the leads that we already had this meant that qualified appointments went up Define what does engaged mean for you and start tracking engaged leads not just New Leads Okay so we've given you high impact metric for the sales team giving you a high impact metric to track for the marketing team let's get one for that product team or the services team customer stories Andor testimonials generated this is a biggie because it can sometimes be difficult to come up with metrics for your product and your service teams now traditional metrics in this space are things like net promoter score or you have customer satisfaction score cessat in in my experience they they tend to lag for a bit too long they're also dependent on survey data we were you know tracking net promoter score and we were tracking customer satisfaction but we wanted something that would give us a bit more insight into were we delivering a good service on behalf of our customers and our clients that that would be a bit more of a lead measure and and would give us that number a bit faster now some of the things that we tried that we found didn't work as well were things like on track rate and completion rate but what we found is that just because a client is on track or just because we serviced a client that didn't necessarily mean that they were happy okay somebody could be on track but kind of miserable and kind of pissed off and somebody could have finished but now that they're done they're not particularly thrilled that they did business with us so on track rate completion rate it's good but it didn't give us the whole picture when do you ask for a customer story not at the end you ask for a testimony or customer story as soon as you know that you have delivered value it's very easy to measure you either got a testimonial you got to customer story or you didn't it's binary did you get it or didn't you get it also it's not relying upon survey data that is inherently statistically significant if you don't have a lot of it and I promise you three but I also promise you a bonus fourth metric and this bonus fourth metric that I want you to start tracking is distributable Cash how much cash do you have available for distribution now this is important because most companies track their profit specifically they're going to track profit on a p&l the problem is that pnls can lie right as you probably know it's very easy to have a p&l profit but no cash and I've seen this happen with a lot of our clients where they're technically on paper profitable but they're completely out of cash so we've got a saying here pnls lie cash doesn't and so we started tracking how much extra cash do we have at the end of every month over and above what we need to keep in savings and operating that's avail ailable for distribution now more importantly we based bonuses and profit sharing on this distributable cash figure not p&l profit not paper profit and definitely not Revenue but how much cash was actually distributed and what do you know all of a sudden everybody on the team was monitoring both the top line and the bottom line instantly everybody got very very interested in what was the company's cash position I and what we started seeing was the company got really really cashr uh really really quickly now one of the things that we fundamentally believe at the scalable company is that the ultimate sign of a healthy business is not Revenue it's not growth it's not net promoter score it's not even p&l profitability the ultimate sign of a healthy business is the ability dist to distribute big fat chunks of cash each and every quarter all right if you like this video then you're probably going to love my other video on how to actually build your CEO dashboard that's going to show you how to really go and think about all of the other metrics that you should be tracking in addition of these three or four that I just gave you I'm going to drop a link uh to that video along with a link to the company scorecard template that we use in the description uh so be sure to check these out and of course if you need help putting any of this stuff together that is exactly what we do at the scalable company we'd love to help you uh do that as well I'll drop a link uh to our servic where you can learn more about that as well as always thanks so much uh for watching and I'll see you in the next one
+
+</details>
