@@ -1,0 +1,48 @@
+---
+title: "On Future-Proofing Your Sales Career | The Sales Gravy Podcast"
+people_mentioned: []
+channel: "Sales Gravy"
+channel_id: "UCUVoyyL3KRtiXFXdcWwN8bA"
+video_id: "iwVTtndEeFM"
+url: "https://www.youtube.com/watch?v=iwVTtndEeFM"
+publish_date: 2021-12-22
+publish_timestamp_utc: "2021-12-22T15:20:37Z"
+duration: "8:50"
+duration_seconds: 530
+views_at_import: 256
+transcript_language: "asr-en"
+has_captions: null
+transcript_status: "done"
+word_count: 1652
+content_type: ""
+delivery_mode: ""
+broad_category: ""
+subcategories: []
+series_name: ""
+episode_id: ""
+primary_person: ""
+host_names: []
+interviewer_names: []
+interviewee_profiles: []
+speaker_profiles: []
+organizations_mentioned: []
+locations_mentioned: []
+tools_mentioned: []
+companies_mentioned: []
+topics: []
+tags: []
+---
+
+
+
+
+
+
+## Full Transcript
+
+<details>
+<summary>Click to expand full transcript (1652 words)</summary>
+
+this is the sales gravy podcast i'm jeb blount best-selling author of fanatical prospecting and sales eq and i'm here to help you open more doors close bigger deals and rock your commission check this is my 10th and my final coronavirus talk if you want to comment on this if you want to connect with me you can text me directly at 706-397-4599 that's 706 397-4599 this text message number allows you to connect directly with me you join my insider group and it's a way for us to talk and if you've got questions if you've got comments on the podcast just send them there a year ago i did the first coronavirus talk and it was about outbound prospecting it was about the fact that no matter when where how as a salesperson your number one job is to go out and fill up the pipeline and a lot of people were asking questions at the beginning of the chronovirus about whether or not they should prospect at all and if we take a look at the last year the sales people that kept the pipeline full crushed it sales people across all industries had the years of their life because they kept prospecting and sells people who were prospecting by foot who were doing it in person moved to the telephone people that were using the telephone found that because they were working at home and not driving as much that they could double up on their prospecting a year ago it was the most important thing that you could do today it is the most important thing that you can do because the pipe is life and the number one reason why people will fail in sales is because they failed a prospect it's just that simple but as we start looking at the future we've been through a lot this year we've got to think as salespeople how do we future proof ourselves the one thing that is absolutely true about the last year is that we compressed about 10 years worth of innovation into the period of about 12 months so salespeople everywhere woke up to a new playing field and by the way this playing field is being driven primarily by buyers because buyers have changed that new playing field was i'm not going in person i'm going to be on a video or i've got to learn how to leverage an omni channel approach to connecting with my customers and moving deals through my pipeline what top sales professionals discovered over the last year is something called blending and what blending is is choosing the communication channel at any given point in the sales process that gives you the highest probability of achieving your sales outcome at the lowest cost of time energy and money and this by the way is the formula for the future it's blending choosing the communication channel that gives you the highest probability of getting the outcome that you desire at any given place in the sales process with any given customer at the lowest cost of time energy and money essentially efficiency plus effectiveness equals productivity that simple so as you start thinking about future proofing yourself the number one thing you got to do is start mastering every single communication channel whether it's direct messaging whether it's the phone whether it's video email snail mail you name it it's the ability to to use every possible way to connect with someone social media smoke signals if you have to mastering all of those channels so that you gain a competitive edge so that you can meet your buyers where they are so that you can blend these different communication channels so that you can have more conversations with people if you just go back to what i said earlier a year ago i talked about prospecting because one of the truths about sales is the more people you talk with the more you're going to sell but because we have all these different channels to use now it makes sense that we can talk to more people in less time which puts more in the pipeline which means that we're going to sell a lot more in the long run this is future proofing now sadly over the last year i've noticed that there are two basic types of salespeople there are wishbones and they're rainmakers the wishbones are the folks that were hoping and wishing that things would go back to the way they were there are people right now looking at the end of the pandemic which is in front of us and it's going to end very soon who are looking at that and saying well i can just go back to the way i was before but let me give you a couple of stats when when mckenzie did a study of b2b sales one of the things they found was that 77 of customers prefer virtual when they're dealing with an existing vendor 71 percent of buyers say that they prefer a virtual interaction at the top of the sales funnel when they're evaluating a new vendor 76 percent of buyers said if they have a choice between a telephone and a video call they want a video call what buyers are telling us is that they like virtual because it's fast it's easy and it's frictionless and the salespeople who are adopting this new technology they're the ones that are owning the future the wishbones who wish things didn't have to change the wishbones who think maybe things will go back to the way they are or the way they were are deluding themselves and in sales you cannot be delusional and successful at the same time the wishbones who are hoping and wishing that they can go back to their comfort zones well it's never going to go back ever we have changed forever so in order to future proof yourself what you have to begin to do is invest and start learning i i use a a simple formula called adopt adapt adept a dot means that i'm constantly looking for new technology new ways to communicate new ways to interact with my customers new ways to sell new ways to make myself better at the craft of selling and then i adapt those new ways to my way of going to market to my customer base to my my industry and so i don't just take everything and say well there's one black and white way of doing things because there's not right sales is about probabilities and i want to to choose things and use things that give me the highest probability in any given situation so i adapt it to my particular way of doing things and then i practice and practice and practice until i become adept at it that's what rainmakers do rainmakers practice they put it into practice and you know they're gonna fail that's okay you're gonna make a mistake here and there that's okay they keep trying wishbones they try it once it doesn't work they just go back to the way things were before the word of the day is future proofing future proof yourself this is what i believe there is never been a better time ever in the history of the sales profession to be in the sales profession we have so many things in front of us so many innovations that are coming our way so many ways to connect with buyers and sales people who step into this future step into this innovation they're going to own the world they're going to be the ones that are helping buyers they're going to be the ones that are cashing huge commission checks they're going to be the ones on the top of the ranking report at their company and they're in their sales organization future proofing is the word of the day so as a sales professional right now as we start looking toward the end of the pandemic instead of looking backward and thinking about maybe things will go back to the way they were i want you to think about moving forward and i want you to think about the explosion of innovation that is going to be coming your way the digital transformation that is going to be rolling over it's like a tsunami and i want you to put on your surfboard and i want you to ride that wave because you the sales professionals the rainmakers that adopt these new techniques you're the ones that will own the future and you are the ones that will take sales to a completely new level all right i want to hear from you i want to hear about how you're future proofing yourself or any questions you have about future proofing yourself career send me a text message at 706 397-4599 that's 706-397-4599 now this is an opt-in text messaging and i will not spam you i'm going to be interacting with you it's an easy way for you to ask questions and you'll be joining my insider group so i'll also send you some inspiration here and there and i may send you a couple of free offers but more than anything it's an opportunity for us to have a conversation away from all of the spying eyes on social media and just talk one on one and i promise you in fact i guarantee you that when you're connecting with me on this uh this platform that you will be connecting directly with me no one else on my team is texting other than me so anything that you want to say ask talk about send me a text message and i'll i'll see you in my insider group [Music] you
+
+</details>

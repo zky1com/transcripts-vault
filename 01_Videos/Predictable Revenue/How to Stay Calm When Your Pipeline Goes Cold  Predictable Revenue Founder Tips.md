@@ -1,0 +1,48 @@
+---
+title: "How to Stay Calm When Your Pipeline Goes Cold | Predictable Revenue Founder Tips"
+people_mentioned: []
+channel: "Predictable Revenue"
+channel_id: "UCaQX8Um5FmYKfDFZO8a9vyw"
+video_id: "APVCIQRyW7I"
+url: "https://www.youtube.com/watch?v=APVCIQRyW7I"
+publish_date: 2025-09-05
+publish_timestamp_utc: "2025-09-05T05:33:04Z"
+duration: "8:15"
+duration_seconds: 495
+views_at_import: 81
+transcript_language: "asr-en"
+has_captions: null
+transcript_status: "done"
+word_count: 1618
+content_type: ""
+delivery_mode: ""
+broad_category: ""
+subcategories: []
+series_name: ""
+episode_id: ""
+primary_person: ""
+host_names: []
+interviewer_names: []
+interviewee_profiles: []
+speaker_profiles: []
+organizations_mentioned: []
+locations_mentioned: []
+tools_mentioned: []
+companies_mentioned: []
+topics: []
+tags: []
+---
+
+
+
+
+
+
+## Full Transcript
+
+<details>
+<summary>Click to expand full transcript (1618 words)</summary>
+
+I remember staring at our forecast. It said we were going to lose $300,000 in the next couple of months unless we did something different. For a bootstrap business, this was basically a death sentence. When your pipeline stalls, it's easy for panic to set in. I know because I did what I like to call the freeze and thrash. First, I froze. I stared at that terrifying forecast like it was the T-Rex in Jurassic Park. If I don't move, maybe it can't hurt me. Of course, that doesn't really help. Then I thrashed. I tried everything I could all at once. Cold emails, cold LinkedIn, desperate outreach ideas so bad they don't even deserve repeating here. So at first I did nothing and then I did everything. And ultimately neither one worked. And here's the problem. When we founders thrash, we lose the one thing that's actually holding things together for us already, and that's consistency. Thrashing sends scattered signals to your team, your prospects, and even to your existing customers. It also creates commission breath. That desperate energy that buyers can smell a mile away. Commission breath will kill more deals than a bad sales pitch. Hands down. Your customers need you to be the steady hand in their decision process. And if you look shaky, they start to worry about whether you're going to be around to support them after the deal closes. So, if thrashing backfires, what's the alternative? One idea that's really helped me is something I stole from a book called Good Strategy, Bad Strategy. Richard, the author, outlines a four-part system that I apply pretty much every time I've got to make a strategic decision at my company. It consists of four steps. Define the situation, diagnose the problem, choose your guiding policy, and take coherent action. So, step one, write it down. What's happening? Why is it bad? What's not so bad? Basically, define just get all the context out and onto the page. It's absolutely imperative that you write this down. It could be paper, it could be digital paper, whatever. I like to use a Google doc because I use Google Docs for everything, but it doesn't have to be. Step two is to diagnose the problem. What you really need to hone in on is why are you here? There can be many, many reasons, but we want to pick the biggest, meiest, hairiest reason why we are in the situation that is undesirable. Is it timing? Is it process? Market conditions, though, it's usually not market conditions. Is it execution? Is it something else? Really got to get to that the crux of what is the problem. Step three is to choose your guiding policy. This is where you take the diagnosis that really kind of points you at, okay, this is the thing we are trying to solve. And your guiding policy defines how you plan to solve it. Not not necessarily the exact steps, but the method that you're going to use. Take for example, I broke my arm when I was in grade six. I may or may not have been swinging at my brother and may or may not have hit the door and I had a hairline fracture. Uh, so the diagnosis is hairline fracture in your arm because you're an idiot. Fair. So if the diagnosis is hairline fracture, what's the guiding policy? Throw a cast on it. Tell the idiot not to pick the cast off or they're going to be back here next week. Then reapply the cast when they get there next week. Guiding policy tells you kind of how you're going to solve the problem. Step four is coherent action. This is where we lay out the plan and the steps that are going to align the whole team instead of scattering our resources around at the symptoms. The goal here is to align the entire team around solving that one single most important problem to you. Three rules to avoid thrashing. First, trust your playbook. You got to stay calm. Don't shortcut discovery. Don't rush deals. Don't try and close them faster just because you need that deal to close this month. This is the biggest thing that you can do to absolutely murder your sales pipeline is chasing deals. When people and prospects feel like you're chasing them, like you're pushing them just a little bit too hard, they're going to start to pull away. They're going to start to think, "Okay, well, why does this person need this deal so bad? Maybe there's something wrong in the company. Maybe they're short on cash. Maybe they're just a bad salesperson." The number one reason why founders start to lose deals when they get desperate is because they are desperate and they act desperate and they let that show to founders or let that show to their prospects. So, number one, trust your playbook. Keep doing the same thing in the same way. Step two, focus on what you can control. You can't change the economy. You can't change the way your customers feel about your product. You can't change when your customer goes on vacation. What you can control, the questions you ask, the way you ask the questions, the stories you tell, the way you work the deals. Focus on those things. Don't focus on the things that are outside of your control. that leads to complaining, whining, and spinning, freezing like the T-Rex is coming at you. Rule three, calm, not chaos. If you need to do something different, great. Do it. But do it one at a time and be thoughtful about it. Don't rush it. Don't try and do 10 things at once. Go through your good strategy, bad strategy, you know, diagnosis, situation, etc., and then find one thing to do differently. Don't do 10, do one. Maybe do two. Three, if the third thing is going to be booking a call on a call, that one's important. Here's the highest converting move I found. Go back into your CRM. If you've been working deals for more than 6 months, you probably have money in your CRM. Doesn't have to be a CRM. It could be a spreadsheet. Wherever you keep track of your deals, go there. Email 10 people right now. Pause this video. Go do it right now. It's going to make your life so much easier. Why? Because these are people that you've already had a conversation with that know about your product that know you are a real human and not some who's just going to try and force software that they don't need down their throat and their circumstances have probably changed. It's amazing what 6 months will do. Something that is not a top priority for me right now is going to be a massive priority for me in 6 months. Do I know what that thing is going to be? Absolutely not. It's impossible to say it's 6 months from now. Humans are naturally terrible at forecasting and estimating. So look at that pipeline. All those people that said no didn't actually say no. They said not right now. So go back and see if right now might be a good time to chat. That's really all you have to do. Really easy, simple follow-ups. Great if you've got high context follow-ups. If you were taking good notes about what needs to happen next and why it's not a good fit right now and why they ghosted you or what might have changed, those are great high context follow-ups. If you need to read a little bit more about high context follow-ups, I'll put a link in the description to a great post I wrote about sending high context follow-ups. I've said that word too many times. We're going to move on. If they didn't tell you to f off and die, then you probably want to reach out to them. The best way to make sure this happens on the regular is to turn it into a habit. I like to do this on Friday afternoons because it's my least productive selling time of the week. And let's be honest, not a lot is happening at 3:30 on a Friday, but something productive can if you follow follow-up Fridays. So, what I like to do is take an hour every Friday afternoon. And my goal is to send 10 follow-up emails. That's it. That's the that's the whole goal. I want to make it really easy to initiate the habit. I don't want my brain to have to think or go, "Oh, this is going to be a really hard thing." just all I have to do is send in. The reason why follow-ups work well, like we talked about before, you've already had a conversation with these people. They already know about your product or your service and they know about you. They trust you. You are somebody you met 6 months ago. You turned out not to be a total Every founder knows that empty terrifying moment when deals slip and your pipeline starts to feel a little bit thin. The difference between the founders who survive and those who don't isn't avoiding the revenue dips. It's how you respond. Winners stay ready, trust their process, and work on relationships they've already built. The market doesn't owe you revenue on your timeline, but if you stay calm and focus on what you can control, you'll come through this stronger. If this video helped, check out my deep dive on high context follow-up in the link below. Thanks. [Music]
+
+</details>

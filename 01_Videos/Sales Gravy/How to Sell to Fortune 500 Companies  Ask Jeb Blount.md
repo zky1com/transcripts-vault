@@ -1,0 +1,48 @@
+---
+title: "How to Sell to Fortune 500 Companies | Ask Jeb Blount"
+people_mentioned: []
+channel: "Sales Gravy"
+channel_id: "UCUVoyyL3KRtiXFXdcWwN8bA"
+video_id: "2Zfdhf6baus"
+url: "https://www.youtube.com/watch?v=2Zfdhf6baus"
+publish_date: 2026-07-15
+publish_timestamp_utc: "2026-07-15T15:00:06Z"
+duration: "8:17"
+duration_seconds: 497
+views_at_import: 467
+transcript_language: "asr-en"
+has_captions: null
+transcript_status: "done"
+word_count: 1678
+content_type: ""
+delivery_mode: ""
+broad_category: ""
+subcategories: []
+series_name: ""
+episode_id: ""
+primary_person: ""
+host_names: []
+interviewer_names: []
+interviewee_profiles: []
+speaker_profiles: []
+organizations_mentioned: []
+locations_mentioned: []
+tools_mentioned: []
+companies_mentioned: []
+topics: []
+tags: []
+---
+
+
+
+
+
+
+## Full Transcript
+
+<details>
+<summary>Click to expand full transcript (1678 words)</summary>
+
+I'm the owner of a small family gifting company, high-end gifting. My challenge is breaking into Fortune 500 companies or smaller that which would to buy bulk. >> Yeah. How do I identify the right decision makers, capture their attention and start the meaningful sales conversation when gifting may not be their primary focus? >> When you say high in gifting, can you give me an example? >> Yes. Our focus is very high-end packaging of the the box of chocolate, the way we ship, the all the paraphernalia that goes into it. Gotcha. >> And the attention to each customer that we give. >> Yeah. Who would you want to target in a Fortune 500 company? Most of our business is is in the holiday season where they send out thousands of gifts with personalization, personal names and all that kind of stuff. It accomplishs bulk because they put an order for x amount of thousands of pieces. I would like to the person either in procurement and HR. >> My beginning is who are you targeting inside these companies? So first of all, do you want to target purchasing? Do you want to target HR? Do you want to target the seuite? Do you want to target the sales VP? Because that's where you've got to begin. But are they sending these gifts to their customers? Are they sending them to their employees? If they're sending them to their employees, then you're most likely going through HR. If they're sending them to customers, then you're probably looking at marketing or sales as an entry point. You've got to decide who you're going after. And it may be if you want them to send it to their employees, you got to start with HR. You want to sell them to their customers, you got to go to sales and marketing. And you need to go both places. Where I wouldn't go is purchasing. I wouldn't start in purchasing. I would start with the stakeholders inside the organization that are most likely to buy what you sell. So, you build a list of the companies you want to go after. It's Fortune 500, that's easy. Fortune 1000, you know who it is. Inc. 1000, you could go after that. Or Inc. 5000, you go after those. But know who they are. But then decide what are the human beings, the people inside those or the roles inside those accounts that you want to sell to. It sounds like what you need is a is a data source and my recommendation would be like go look at a Zoom info. What Zoom Info would be able to do is like take one of those organizations and it can actually build the org chart and the tree and then it can give you contact information, email addresses, cell phone numbers, office phone numbers. That may be really helpful because trying to penetrate a Fortune 500 company. For example, try to talk to the right HR person and doing that on LinkedIn is going to be difficult. But if you take a Zoom Info and pair it with LinkedIn, that can work out really well. And I wrote a book. It's a sister book to Fanatical Prospect. >> I bought that book. I did not get to read it yet, but I was on Zoom. I did purchase Zoom info at a certain point. It just did not do the trick. Am I dreaming over here or I can I can break it through? >> I think you can break through. I think that you may get in one place of organization and have to work your way up or work your way down or work your way across. But I would begin with targeting the right accounts. And you may go like going beyond the Fortune 500, go down to the Fortune 1000. The thing that you got to think about is when you're selling into a Fortune 500 company, a you got to find the right person that you're selling to. But the thing that they want to know is, are you safe? So if I choose to do business with you, are you going to be able to deliver for me? Remember that the people who work in really big companies, their primary objective is to protect their job. I don't mean that to cast a spurs on anybody who works for a big company, but I work for a big company. And the primary objective is don't take risk that can cause you to lose your job, especially in this environment. So, you've got to be a safe choice for them. I mean, that's the selling process. The getting in the door process is you got to know who you want to talk to. I'm sorry Zoom Info didn't do the trick for you. I mean, we use it here at Sales Gravy. It's really successful for us and we break into these companies but it helps us figure out who we need to talk to like we get the person and then when we pair that with LinkedIn it makes us even better. We also use they've got a GTM studio I think is what what it's called but it gives us these signals that we're able to then see businesses that are interested or searching for the things that we do. If you could see that there were people searching for information on gifts, then that would be the person that you wanted to go after. It's not a pipe dream to break into big companies. I mean, I started this company 20 years ago, and I got my big break when ADP did business with me. I broke into that by building relationships across the organization one at a time for over a year. So, you can absolutely break in, but it's hard and it takes a long time. So that brings me to another question. I used to do that when I was younger, build up the relationships and then it was prosperous after a while. Should I say for example take five companies that I go after and try to build relationships or how much should be in my pipeline because to build relationships to say take 30 targets and just follow these through >> somewhere between 25 and 50. >> Okay, great. And the other question was how do companies feel secure when they love your product and buyer says oh this looks great. How does a a small entrepreneurial company? >> It's the chicken to feel the egg, right? So the best way they feel secure is that you are selling to other companies just like them. So So you have to get you have to close other companies that are just like them before they feel secure. But what you can do is like you already have companies that are buying millions of dollars from you. You want to use those as case studies. Get those people to give you testimonials. Be able to tell those stories about how you support them. That's really the key is they want to know that you're not going to help them lose their job because they made a bad decision and picked you. >> Okay, got it. And final question, would it make sense to hire some kind of a sales team? What would you advise me to go down that road or it's just going to before I should first be positioned selling actual to some large companies and then take that through? In terms of having a sales team, the first thing you want to do is make sure that you're able to document and teach your sales system to them because you want to be able to if you bring a salesperson in, show them where to go, teach them what to do, make sure they have data on the customers that they're going after. Hiring a sales team is probably harder than breaking into a Fortune 500 company because you got to hire them, train them, you got to retain them, and they won't know everything you know. And they can tell you this as a founder that the hardest thing that I ever did was hire my first salesperson. But if you can bring the right salesperson in and they can help you, by all means, hire them. Like, bring them in. if you can find the right person. Better to bring someone in that you know that's a part of your business now that knows your business. You just teach them how to sell, but they're already loyal to you than trying to find someone outside your company. >> Great. I really I really appreciate. >> I'm glad you jumped on this and and thanks for listening to my book. I appreciate it very much. >> Most salespeople prospect at a very surface level, but your best entry point into an account might not be who you think it is. And Martin's problem is a stark reminder that you have to map out your ICP. You have to map it to the actual pain and find who feels that pain every single day. And then value bridge that back to the prospect who's going to give you the highest percentage of winning that deal. This week, pick a prospecting list in your system and ask yourself, am I talking to the right person or just the obvious one? And remember, the enduring mantra of ultra high performers is one more call. So, when you're tired and you're ready to go home, pick up that phone one more time and find someone to talk to. This is Jeff Blunt Jr. and we'll catch you next time on the Sales Griby Podcast. Thank you so much for watching this video. Please make sure to click like and subscribe so you never miss a single video. And if you want more sales training content, go to learn.salgravy.com. at salsgriby.com.
+
+</details>
