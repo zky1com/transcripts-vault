@@ -1,16 +1,22 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-21T20:09:51Z
-Date range: 2017-10-25 -> 2026-12-21
+Generated at (UTC): 2026-12-22T20:10:07Z
+Date range: 2017-10-25 -> 2026-12-22
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-22 | 01_Videos/Bloomberg Television/Why Gold Could Rebound in 2027.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/US Passes Sweeping Chip Curbs Aimed at China.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/US Chip Curb Bill Heads to Trump After House Passage.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/China's Human Patients Drive Global Drug Development.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/BofA's Moynihan on Spending, AI, Fed Policy, Regulation.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/US Passes Chip Export Controls & OpenAI Agent Pursues Own Goals  Daybreak Europe 12212026.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/S&P 500 Set for Longest Winning Run Since October.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/How Gen Z Is Saving Movie Theaters.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/How AI Could Transform America’s Infrastructure.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Congress Passes Bills to Curb China's Access to AI Chips.md
 - 2026-12-20 | 01_Videos/Bloomberg Television/JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027.md
 - 2026-12-20 | 01_Videos/Bloomberg Television/GOP Unity Tested After Trump’s Epstein Veto.md
 - 2026-12-20 | 01_Videos/Bloomberg Television/Bookmarked News Stories On Our Reading List (4aQkz_C2Xrc).md
