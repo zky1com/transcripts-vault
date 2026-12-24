@@ -1,24 +1,123 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-22T20:10:07Z
-Date range: 2017-10-25 -> 2026-12-22
+Generated at (UTC): 2026-12-24T20:11:11Z
+Date range: 2017-10-25 -> 2026-12-24
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-24 | 01_Videos/Bloomberg Television/US-China Trade Truce, Tech Rally Lift Sentiment.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/US-China Trade Truce Extended By Six Months  Daybreak Europe 12242026.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/US-China Trade Truce at Risk From New Tech Curbs.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/US Says China Trade Truce Extended for Six Months.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/US and China Play Truce or Dare With Chips and Rare Earths.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/The Impact of the Ukraine War on European Defense.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/Stocks edge higher following US-China trade truce extension.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/Stocks Aren't Egregiously Overvalued Market Analysis.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5Gallon.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/India's Bank Reforms Hinge on Investor Confidence.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/Imperial Brands Minded to Accept Takeover Bid  The Pulse 12242026.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/Christmas Eve U.S.-China Trade Truce & Ukraine Ceasefire.md
+- 2026-12-24 | 01_Videos/Bloomberg Television/Chelsea Clock Company Bets on Market For Heritage Pieces.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Why the US-China Trade Truce Was Extended by Six Months.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/What China Is Doing to Save Its Stock Market.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Wall Street Weighs Fed Rate Outlook.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Trump's Options on the Curbing Chips to China Bill.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Trump Signals Skepticism With 10 Days to Sign or Veto US Chip Bill.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Trump Signals Reservation on China Chip Curbs.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Trump Risks Global Blowback from Chip Curbs, Massive Attack on Kyiv.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Trump In a Bind Over Chip Exports to China.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Trump Boxed In on New US Chip Curbs as Allies Raise Concerns.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Tax the Rich Why Governments Are Raising Taxes on Second Homes.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Stocks pare gains after final inflation print of the year.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/President Trump Signals Skepticism over US Chip Curbs  Daybreak Europe 12232026.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/President Trump Meets New Israeli Leader Gadi Eisenkot, Says No 'Immediate Plan' on Iran Attack.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/PCE to Reinforce Dollar G10 Advantage Market Analysis.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Daymond John & Kerim Kfuri on Supply Chain Management.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Data Centers More Than Just for AI Cato’s Huddleston.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/College Sports Who Makes the Rules Now, the NCAA or the Courts.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/China Said to Mull Rare Earth Curbs Over US Chip Bill  The Pulse 12232026.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Bostic Says Fed Could Hike Rates 2-3 More Times.md
+- 2026-12-23 | 01_Videos/Bloomberg Television/Bostic Says 'We Have an Inflation Problem'.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/“Connectivity Is Fundamental” to AI Former Sen. Gardner.md
 - 2026-12-22 | 01_Videos/Bloomberg Television/Why Gold Could Rebound in 2027.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules.md
 - 2026-12-22 | 01_Videos/Bloomberg Television/US Passes Sweeping Chip Curbs Aimed at China.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/US Consumer Confidence Dips in December.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/US Chip Export Curbs Sour Market Mood.md
 - 2026-12-22 | 01_Videos/Bloomberg Television/US Chip Curb Bill Heads to Trump After House Passage.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Trump, Israel’s Eisenkot Set to Discuss Iran, Regional Security.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Trump, Eisenkot Set for Mar-a-Lago Talks Tonight.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Trump Says Red Cross Headquarters Will Become White House Annex.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/The Hidden Trap Inside Britain’s Apartment Market.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Stocks Decline as AI Chip Crackdown Halts Rally.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Stocks Can Extend Higher but Face Tough 2027 Market Analysis.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/SpaceX Lands Starship, Completing First-Ever Double Catch.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Nike May Cut Ties With NBA Star LeBron James.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Miller Expects Successful Eisenkot-Trump Meeting.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Mahajan of Edward Jones Sees No Recession on the Horizon.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Israel's Eisenkot to Meet Trump at Mar-a-Lago What to Expect.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Europe & China Push Back Against US Chip Curbs  The Pulse 12222026.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Elliott  Stake in Amrize; SpaceX Rises.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Conflicts in Iran, Ukraine Will Continue to Weigh on Oil Prices, Blanch Says.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Chip Selloff Stalls Year-End Rally; Congress Passes China Chip Curbs; Trump to Meet Eisenkot.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk.md
 - 2026-12-22 | 01_Videos/Bloomberg Television/China's Human Patients Drive Global Drug Development.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/China Slams US ‘Frenzy’ of Chip Curbs  Daybreak Europe 12222026.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Can Berlin Seize Its Way Out of a Housing Crisis.md
 - 2026-12-22 | 01_Videos/Bloomberg Television/BofA's Moynihan on Spending, AI, Fed Policy, Regulation.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/Albanese Faces Mounting Cybersecurity Concerns in Australia.md
+- 2026-12-22 | 01_Videos/Bloomberg Television/AI Shopping Goes Mainstream, With a Catch.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/US Senate Passes Chip Curbs as Nvidia Fallout Widens.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/US Senate Passes AI Chip Controls Aimed at China.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/US Passes Chip Export Controls & OpenAI Agent Pursues Own Goals  Daybreak Europe 12212026.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/US Chip Curbs & Anthropic to Join Nasdaq 100  The Pulse 12212026.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Trump’s Grip on Republicans Faces New Test.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/The Path for Markets Is Higher in 2027, Says RBC's Calvasina.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Stocks Rise on Year-End Rally Hopes; Senate Passes AI Chip Export Controls; Saudi Port Attacked.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/S&P 500 Set for Longest Winning Run Since October.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/OpenAI Halts Experimental AI After Agents Pursue Own Goals.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/One Times Square Gets Ready for NYE After $550 Million Revamp.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Israel Gives Hamas Three Months to Disarm or Face Action.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/IMAX on Dunesday Opening in APAC.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/How Gen Z Is Saving Movie Theaters.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/How AI Could Transform America’s Infrastructure.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/House Expects to Pass Chip Export Control Bill.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Export Controls Should Have Been in Place Before Levin.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/EBY CEO Renata Black & Rosario Dawson on Disrupting the Intimates Industry.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/DJ Cedric Gervais on Opening Guest House Aspen.md
 - 2026-12-21 | 01_Videos/Bloomberg Television/Congress Passes Bills to Curb China's Access to AI Chips.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Citi Targets S&P 500 at 8,300.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Best of Bloomberg Women, Money & Power 2026.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Asian Investors Shrug Off New US AI Chip Restrictions on China.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Anthropic Holds Key to How Far AI Rebound Runs Market Analysis.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/Anthropic Has to Find a Way to Appeal to Normal People, Goldberg Says.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/AI Wealth Fuels Private Jet Boom.md
+- 2026-12-21 | 01_Videos/Bloomberg Television/AI Buildout Under Democratic Congress.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/What We Learned About AI in 2026.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/What It Takes to Rebuild Black Wall Street.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/Vance Struggles to Distinguish Himself From Trump.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/US Employers Scale Back Spousal Health Benefits.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/Trump Enters 2027 as a Lame Duck With His GOP Pushing Back.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/Senate Passes Chip Security Act to Tighten AI Chip Export Controls.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/PIMCO Sees Favorable Outlook for Bonds in 2027.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/Miami’s Luxury Condo Boom Pricing the Middle Class Out.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/Lutnick ‘Needs to Go,’ Treasury Needs Better Leadership, says Rep. Ivey.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/Jeeves of New York on the Luxury Fashion's Durability Problem.md
 - 2026-12-20 | 01_Videos/Bloomberg Television/JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/How China’s Milk Tea Wars Sparked an Export Boom.md
 - 2026-12-20 | 01_Videos/Bloomberg Television/GOP Unity Tested After Trump’s Epstein Veto.md
+- 2026-12-20 | 01_Videos/Bloomberg Television/BTW Headlines You May Have Missed (TOO35T-zt1Y).md
 - 2026-12-20 | 01_Videos/Bloomberg Television/Bookmarked News Stories On Our Reading List (4aQkz_C2Xrc).md
 - 2026-12-19 | 01_Videos/Bloomberg Television/‘Avengers’ and ‘Dune’ Fuel Box Office Revival.md
 - 2026-12-19 | 01_Videos/Bloomberg Television/Wall Street Week  Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review.md
