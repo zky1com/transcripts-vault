@@ -1,11 +1,13 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-25T20:06:48Z
-Date range: 2017-10-25 -> 2026-12-25
+Generated at (UTC): 2026-12-26T20:06:38Z
+Date range: 2017-10-25 -> 2026-12-26
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-26 | 01_Videos/Bloomberg Television/MLB Lockout Threatens 2027 Baseball Season.md
+- 2026-12-26 | 01_Videos/Bloomberg Television/Christmas Saturday Special.md
 - 2026-12-25 | 01_Videos/Bloomberg Television/AI Trade Faces Test on Returns Says Troy Gayeski.md
 - 2026-12-24 | 01_Videos/Bloomberg Television/US-China Trade Truce, Tech Rally Lift Sentiment.md
 - 2026-12-24 | 01_Videos/Bloomberg Television/US-China Trade Truce Extended By Six Months  Daybreak Europe 12242026.md
