@@ -1,11 +1,40 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-27T20:06:25Z
-Date range: 2017-10-25 -> 2026-12-27
+Generated at (UTC): 2026-12-30T20:09:22Z
+Date range: 2017-10-25 -> 2026-12-30
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-30 | 01_Videos/Bloomberg Television/Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'.md
+- 2026-12-30 | 01_Videos/Bloomberg Television/Cuba's UN Envoy Condemns US Attack as Unjustified.md
+- 2026-12-30 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12302026.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Waltz Says Trump Won’t Let Cuba Be a Threat.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Trump’s Next Steps in Question Following Cuban Airstrikes.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Trump Defends Cuba Strike Amid Democrats' Rebuke.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/The Geopolitical Implications of US Airstrikes on Cuba.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Taiwan Rattled as Trump Echoes Xi’s Talking Points.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Oil Analyst Sen Says Shorting Crude Is ‘Dangerous Trade’.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Must 'Kick the Tires' on Cuban 'Imminent Threat' Claims, Says Jack Devine.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Musk, Altman, Amodei to Face House in Unprecedented AI Hearing.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Hacker Steals Google Gemini AI Code.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Esper Skeptical There Can Be Regime Change in Cuba.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Earnings Expectations Are Too High, Says Crossmark's Fernandez.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Claim of Immediate Threat From Cuba is 'Dubious,' Says Esper.md
+- 2026-12-29 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12292026.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Why Lab-Grown Diamonds Are Disrupting the Diamond Industry.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/US Targets Cuban Drone and Missile Sites.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Trump to Let China Chip Curbs Become Law, Risking Trade Truce.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Trump Strikes Cuba, Targeting Naval Shipyard.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Trump Calls Cuba Strikes a Success, Warns Against Retaliation.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Trump 'Not Afraid to Lead' on Cuba, Says Haley Stevens.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/The Strategic Objectives of the US Airstrikes on Cuba.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Signs Cubans 'Willing to Talk', Says Brig. Gen. Mark Kimmitt.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Nordstrom Forges Path Forward as a Private Company.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Cuba Calls US Attack an Unjustified Act of Aggression.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Bloomingdale’s CEO on Holiday Shopping Outlook.md
+- 2026-12-28 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12282026.md
 - 2026-12-27 | 01_Videos/Bloomberg Television/Why Botswana Wants More of De Beers as Diamond Demand Slumps.md
 - 2026-12-27 | 01_Videos/Bloomberg Television/Privacy Concerns Over ChatGPT’s Memory Feature.md
 - 2026-12-27 | 01_Videos/Bloomberg Television/Inflation, AI and Politics Shape Wall Street’s Outlook.md
