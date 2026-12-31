@@ -1,12 +1,17 @@
 # Bloomberg Television
 
 Auto-generated daily routing shard.
-Generated at (UTC): 2026-12-30T20:09:22Z
-Date range: 2017-10-25 -> 2026-12-30
+Generated at (UTC): 2026-12-31T20:12:06Z
+Date range: 2017-10-25 -> 2026-12-31
 
 ## 01_Videos / Bloomberg Television
 
+- 2026-12-31 | 01_Videos/Bloomberg Television/Dan Ives Sees Markets Mispricing Tech Opportunities in 2027.md
+- 2026-12-31 | 01_Videos/Bloomberg Television/Brownstein 2028 Presidential Announcements are Coming.md
+- 2026-12-31 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12312026.md
+- 2026-12-30 | 01_Videos/Bloomberg Television/US Probes Source of Purported Cuban Weapons.md
 - 2026-12-30 | 01_Videos/Bloomberg Television/Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'.md
+- 2026-12-30 | 01_Videos/Bloomberg Television/Democrats Look to Fulfill Promises in 120th Congress.md
 - 2026-12-30 | 01_Videos/Bloomberg Television/Cuba's UN Envoy Condemns US Attack as Unjustified.md
 - 2026-12-30 | 01_Videos/Bloomberg Television/Bloomberg Surveillance 12302026.md
 - 2026-12-29 | 01_Videos/Bloomberg Television/Waltz Says Trump Won’t Let Cuba Be a Threat.md
